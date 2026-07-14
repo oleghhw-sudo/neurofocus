@@ -1,11 +1,11 @@
 # Graph Report - .  (2026-07-14)
 
 ## Corpus Check
-- 68 files · ~1,088,726 words
+- 68 files · ~1,091,357 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 152 nodes · 95 edges · 67 communities detected
+- 153 nodes · 98 edges · 67 communities detected
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
@@ -81,14 +81,14 @@
 ## God Nodes (most connected - your core abstractions)
 1. `deriveChapterMood()` - 4 edges
 2. `assembleBooks()` - 3 edges
-3. `resolveScene()` - 3 edges
-4. `RootLayout()` - 2 edges
-5. `formatTime()` - 2 edges
-6. `formatAudioTime()` - 2 edges
-7. `getBooks()` - 2 edges
-8. `getBookById()` - 2 edges
-9. `getNativeStorage()` - 2 edges
-10. `getPlatformStorage()` - 2 edges
+3. `fallback()` - 3 edges
+4. `getBooks()` - 3 edges
+5. `getBookById()` - 3 edges
+6. `resolveScene()` - 3 edges
+7. `RootLayout()` - 2 edges
+8. `formatTime()` - 2 edges
+9. `formatAudioTime()` - 2 edges
+10. `getNativeStorage()` - 2 edges
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.
@@ -112,12 +112,12 @@ Cohesion: 0.53
 Nodes (4): clampIntensity(), deriveChapterMood(), getChapterMoodPreset(), normalizeMood()
 
 ### Community 4 - "Community 4"
-Cohesion: 0.4
-Nodes (0): 
+Cohesion: 0.8
+Nodes (4): assembleBooks(), fallback(), getBookById(), getBooks()
 
 ### Community 5 - "Community 5"
-Cohesion: 0.83
-Nodes (3): assembleBooks(), getBookById(), getBooks()
+Cohesion: 0.4
+Nodes (0): 
 
 ### Community 6 - "Community 6"
 Cohesion: 0.83

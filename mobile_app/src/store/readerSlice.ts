@@ -42,6 +42,34 @@ const defaultProgress: BookProgress = {
   audioMoodOverride: {},
 }
 
+/**
+ * Fills in fields that a persisted entry predates.
+ *
+ * `bookProgress[id] ?? defaultProgress` only guards a MISSING entry. An entry written by
+ * an older build EXISTS but lacks whatever field was added since — so the `??` passes it
+ * through and the next property access crashes (`prev.audioPositionMs[chapterId]` on
+ * undefined). Every read of a persisted entry goes through here, so adding a field to
+ * BookProgress cannot break an existing install again.
+ */
+function normalizeProgress(entry: Partial<BookProgress> | undefined): BookProgress {
+  if (!entry) return defaultProgress
+  return {
+    currentChapterIndex: entry.currentChapterIndex ?? defaultProgress.currentChapterIndex,
+    scrollProgress: entry.scrollProgress ?? defaultProgress.scrollProgress,
+    audioPositionMs: entry.audioPositionMs ?? {},
+    audioMoodOverride: entry.audioMoodOverride ?? {},
+  }
+}
+
+/**
+ * Reference-stable: returns the stored object itself, or the shared `defaultProgress`
+ * singleton. Must NEVER construct a new object — this feeds `useReaderStore(selectProgress)`,
+ * and zustand compares selector output by reference. A fresh object per call means a fresh
+ * reference per render, which zustand reads as "state changed" → infinite render loop.
+ *
+ * Persisted entries are repaired once in `onRehydrateStorage`, so they are already complete
+ * by the time anything reads them here.
+ */
 function getProgress(state: ReaderStore): BookProgress {
   if (!state.activeBookId) return defaultProgress
   return state.bookProgress[state.activeBookId] ?? defaultProgress
@@ -101,7 +129,7 @@ export const useReaderStore = create<ReaderStore>()(
       setCurrentChapter: (index) => {
         const { activeBookId, bookProgress } = get()
         if (!activeBookId) return
-        const prev = bookProgress[activeBookId] ?? defaultProgress
+        const prev = normalizeProgress(bookProgress[activeBookId])
         set({
           bookProgress: {
             ...bookProgress,
@@ -113,7 +141,7 @@ export const useReaderStore = create<ReaderStore>()(
       setScrollProgress: (progress) => {
         const { activeBookId, bookProgress } = get()
         if (!activeBookId) return
-        const prev = bookProgress[activeBookId] ?? defaultProgress
+        const prev = normalizeProgress(bookProgress[activeBookId])
         set({
           bookProgress: {
             ...bookProgress,
@@ -125,7 +153,7 @@ export const useReaderStore = create<ReaderStore>()(
       setAudioPosition: (chapterId, positionMs) => {
         const { activeBookId, bookProgress } = get()
         if (!activeBookId) return
-        const prev = bookProgress[activeBookId] ?? defaultProgress
+        const prev = normalizeProgress(bookProgress[activeBookId])
         set({
           bookProgress: {
             ...bookProgress,
@@ -140,14 +168,14 @@ export const useReaderStore = create<ReaderStore>()(
       getAudioPosition: (chapterId) => {
         const { activeBookId, bookProgress } = get()
         if (!activeBookId) return 0
-        const prev = bookProgress[activeBookId] ?? defaultProgress
+        const prev = normalizeProgress(bookProgress[activeBookId])
         return prev.audioPositionMs[chapterId] ?? 0
       },
 
       setAudioMoodOverride: (chapterId, mood) => {
         const { activeBookId, bookProgress } = get()
         if (!activeBookId) return
-        const prev = bookProgress[activeBookId] ?? defaultProgress
+        const prev = normalizeProgress(bookProgress[activeBookId])
         const nextOverride = { ...prev.audioMoodOverride }
         if (mood === undefined) {
           delete nextOverride[chapterId]
@@ -165,7 +193,7 @@ export const useReaderStore = create<ReaderStore>()(
       getAudioMoodOverride: (chapterId) => {
         const { activeBookId, bookProgress } = get()
         if (!activeBookId) return undefined
-        const prev = bookProgress[activeBookId] ?? defaultProgress
+        const prev = normalizeProgress(bookProgress[activeBookId])
         return prev.audioMoodOverride?.[chapterId]
       },
 
@@ -180,8 +208,20 @@ export const useReaderStore = create<ReaderStore>()(
         activeBookId: state.activeBookId,
         reduceLoad: state.reduceLoad,
       }),
-      onRehydrateStorage: () => () => {
-        useReaderStore.setState({ hasHydrated: true })
+      // Normalize persisted entries ONCE, here — not on every read.
+      //
+      // Entries written by older builds lack fields added since (e.g. `audioPositionMs`),
+      // and `bookProgress[id] ?? defaultProgress` waves them through because they exist.
+      // Repairing them inside the selector instead would return a fresh object on every
+      // call; zustand compares selector output by reference, so that is an infinite
+      // render loop. Fixing the data at the boundary keeps reads reference-stable.
+      onRehydrateStorage: () => (state) => {
+        const raw = state?.bookProgress
+        const repaired: Record<string, BookProgress> = {}
+        for (const [bookId, entry] of Object.entries(raw ?? {})) {
+          repaired[bookId] = normalizeProgress(entry as Partial<BookProgress>)
+        }
+        useReaderStore.setState({ bookProgress: repaired, hasHydrated: true })
       },
     },
   ),
