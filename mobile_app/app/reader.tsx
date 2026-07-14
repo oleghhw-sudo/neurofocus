@@ -17,7 +17,7 @@ import { router, useLocalSearchParams } from 'expo-router'
 import { BodyText } from '@/components/ui/BodyText'
 import { Heading } from '@/components/ui/Heading'
 import { Screen } from '@/components/ui/Screen'
-import { getBookById } from '@/repositories/bookRepository'
+import { getBookById, lastFallbackReason, type ContentSource } from '@/repositories/bookRepository'
 import { useChapterAudio } from '@/hooks/useChapterAudio'
 import { useStableSoundState } from '@/hooks/useStableSoundState'
 import { useSceneManager } from '@/hooks/useSceneManager'
@@ -40,6 +40,7 @@ function formatAudioTime(posMs: number, durMs: number): string {
 export default function ReaderScreen() {
   const { bookId } = useLocalSearchParams<{ bookId: string }>()
   const [book, setBook] = useState<Book | null>(null)
+  const [contentSource, setContentSource] = useState<ContentSource | null>(null)
   const [showChapterList, setShowChapterList] = useState(false)
   const reduceLoad = useReaderStore((s) => s.reduceLoad)
   const scrollRef = useRef<ScrollView>(null)
@@ -222,7 +223,10 @@ export default function ReaderScreen() {
   useEffect(() => {
     if (!bookId) return
     useReaderStore.getState().openBook(bookId)
-    getBookById(bookId).then((result) => setBook(result.book ?? null))
+    getBookById(bookId).then((result) => {
+      setBook(result.book ?? null)
+      setContentSource(result.source)
+    })
     return () => { useReaderStore.getState().closeBook() }
   }, [bookId])
 
@@ -715,8 +719,20 @@ export default function ReaderScreen() {
               padding: 10,
             }}
           >
-            <Text style={{ color: '#4f4', fontSize: 10, lineHeight: 15, fontFamily: 'monospace' }}>
+            <Text
+              style={{
+                color: contentSource === 'mock' ? '#f66' : '#4f4',
+                fontSize: 10,
+                lineHeight: 15,
+                fontFamily: 'monospace',
+              }}
+            >
               {[
+                contentSource === 'mock'
+                  ? `⚠ SOURCE     MOCK — scene signal is flat`
+                  : `source       ${contentSource ?? 'loading…'}`,
+                ...(lastFallbackReason ? [`⚠ reason     ${lastFallbackReason}`] : []),
+                `─────────────────────────────`,
                 `¶ id         ${currentParagraph?.id ?? '—'}`,
                 `¶ mood       ${currentParagraph?.mood ?? '—'}`,
                 `¶ intensity  ${currentParagraph?.intensity ?? '—'}`,

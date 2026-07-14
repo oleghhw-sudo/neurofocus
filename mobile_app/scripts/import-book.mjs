@@ -25,14 +25,18 @@ import { resolve } from 'node:path'
 
 const args = process.argv.slice(2)
 const dryRun = args.includes('--dry-run')
+const force = args.includes('--force')
 const file = args.find((a) => !a.startsWith('--'))
 
 if (!file) {
-  console.error('Usage: node scripts/import-book.mjs <path-to-markdown> [--dry-run]')
+  console.error('Usage: node scripts/import-book.mjs <path-to-markdown> [--dry-run] [--force]')
+  console.error('')
+  console.error('  --dry-run  parse and report; also show what an import would DELETE')
+  console.error('  --force    overwrite even when the id belongs to a differently-titled book')
   console.error('')
   console.error('Examples:')
-  console.error('  node scripts/import-book.mjs content/echoes-of-perception.md')
   console.error('  node scripts/import-book.mjs content/echoes-of-perception.md --dry-run')
+  console.error('  node scripts/import-book.mjs content/echoes-of-perception.md')
   process.exit(1)
 }
 
@@ -40,16 +44,14 @@ if (!file) {
 
 const ROOT = new URL('..', import.meta.url).pathname
 
+/**
+ * Loads .env.local into process.env. Returns false when the file is absent instead of
+ * exiting — `--dry-run` must still parse and report offline. Only a real import treats
+ * missing credentials as fatal.
+ */
 function loadEnv() {
   const envPath = resolve(ROOT, '.env.local')
-  if (!existsSync(envPath)) {
-    console.error('Error: Missing .env.local')
-    console.error('')
-    console.error('Create mobile_app/.env.local with:')
-    console.error('  SUPABASE_URL=https://your-project.supabase.co')
-    console.error('  SUPABASE_SERVICE_ROLE_KEY=your-service-role-key')
-    process.exit(1)
-  }
+  if (!existsSync(envPath)) return false
   const lines = readFileSync(envPath, 'utf-8').split('\n')
   for (const line of lines) {
     const trimmed = line.trim()
@@ -60,6 +62,7 @@ function loadEnv() {
     const val = trimmed.slice(eqIndex + 1).trim()
     if (!process.env[key]) process.env[key] = val
   }
+  return true
 }
 
 // ── Parse markdown ───────────────────────────────────────────────
@@ -321,6 +324,95 @@ function deriveChapterMood(paragraphs) {
   return { mood: dominant, intensity }
 }
 
+// ── Supabase access ──────────────────────────────────────────────
+
+/**
+ * Builds a service-role client. Returns null when credentials are absent, so `--dry-run`
+ * still works offline — it just cannot report what an import would delete.
+ */
+async function connect() {
+  loadEnv()
+  const url = process.env.SUPABASE_URL
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY
+  if (!url || !key) return null
+
+  const { createClient } = await import('@supabase/supabase-js')
+  return createClient(url, key, {
+    auth: { autoRefreshToken: false, persistSession: false },
+  })
+}
+
+/**
+ * What currently lives under this book id. Import is a full replace, so everything
+ * reported here is what the import would destroy.
+ */
+async function inspectExisting(supabase, bookId) {
+  const empty = { book: null, chapters: 0, paragraphs: 0, withPacing: 0, transitions: 0 }
+
+  const { data: bookRow } = await supabase
+    .from('books')
+    .select('id, title')
+    .eq('id', bookId)
+    .maybeSingle()
+
+  if (!bookRow) return empty
+
+  const { data: chapterRows } = await supabase
+    .from('chapters')
+    .select('id')
+    .eq('book_id', bookId)
+
+  const chapterIds = (chapterRows ?? []).map((c) => c.id)
+  if (chapterIds.length === 0) {
+    return { ...empty, book: bookRow }
+  }
+
+  const { data: paraRows } = await supabase
+    .from('paragraphs')
+    .select('id, pacing, is_transition')
+    .in('chapter_id', chapterIds)
+
+  const paras = paraRows ?? []
+  return {
+    book: bookRow,
+    chapters: chapterIds.length,
+    paragraphs: paras.length,
+    withPacing: paras.filter((p) => p.pacing).length,
+    transitions: paras.filter((p) => p.is_transition).length,
+  }
+}
+
+/**
+ * Dry-run half of the collision guard: report what would be deleted, and whether the
+ * import would be refused. Never writes.
+ */
+async function reportImpact(book) {
+  const supabase = await connect()
+  if (!supabase) {
+    console.log('Impact on database: unknown (no SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY).')
+    return
+  }
+
+  const existing = await inspectExisting(supabase, book.id)
+
+  if (!existing.book) {
+    console.log(`Impact on database: "${book.id}" does not exist yet — nothing would be deleted.`)
+    return
+  }
+
+  console.log(`Impact on database — importing REPLACES id "${book.id}":`)
+  console.log(`  would delete: "${existing.book.title}"`)
+  console.log(`    ${existing.chapters} chapters, ${existing.paragraphs} paragraphs`)
+  console.log(`    ${existing.withPacing} with pacing, ${existing.transitions} transitions`)
+
+  if (existing.book.title !== book.title) {
+    console.log('')
+    console.log(`  ⛔ ID COLLISION — the database book is titled "${existing.book.title}",`)
+    console.log(`     this file is "${book.title}". A real import would be REFUSED.`)
+    console.log(`     Fix the frontmatter id, or pass --force to overwrite deliberately.`)
+  }
+}
+
 // ── Dry run report ───────────────────────────────────────────────
 
 function printDryRun(book, chapters) {
@@ -416,31 +508,56 @@ async function importBook(filePath) {
 
   if (dryRun) {
     printDryRun(book, chapters)
+    await reportImpact(book)
     return
   }
 
-  // Load env and connect only when actually writing
-  loadEnv()
-
-  const url = process.env.SUPABASE_URL
-  const key = process.env.SUPABASE_SERVICE_ROLE_KEY
-
-  if (!url) {
-    console.error('Error: SUPABASE_URL is not set in .env.local')
+  const supabase = await connect()
+  if (!supabase) {
+    console.error('Error: SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY are not set in .env.local')
     process.exit(1)
   }
-  if (!key) {
-    console.error('Error: SUPABASE_SERVICE_ROLE_KEY is not set in .env.local')
-    process.exit(1)
-  }
-
-  const { createClient } = await import('@supabase/supabase-js')
-  const supabase = createClient(url, key, {
-    auth: { autoRefreshToken: false, persistSession: false },
-  })
 
   console.log(`Importing: "${book.title}" (${book.id})`)
   console.log(`  ${chapters.length} chapters, ${chapters.reduce((n, c) => n + c.paragraphs.length, 0)} paragraphs`)
+
+  // ── Collision guard ────────────────────────────────────────────
+  //
+  // This import is destructive: it deletes every chapter under book.id and cascades to
+  // their paragraphs. If book.id already belongs to a DIFFERENT book, that wipes real
+  // content. This exact hazard was live for months — `echoes-of-perception.md` carried
+  // `id: book-3`, which by then belonged to a fully annotated Hemingway text seeded
+  // outside the importer. Running the import would have destroyed the only annotated
+  // content in the project.
+  //
+  // Rule: same id + different title → refuse. `--force` overrides, deliberately.
+  const existing = await inspectExisting(supabase, book.id)
+
+  if (existing.book) {
+    console.log('')
+    console.log(`  ⚠ "${book.id}" already exists in the database:`)
+    console.log(`      title:      "${existing.book.title}"`)
+    console.log(`      chapters:   ${existing.chapters}`)
+    console.log(`      paragraphs: ${existing.paragraphs} (${existing.withPacing} with pacing, ${existing.transitions} transitions)`)
+    console.log(`  This import DELETES all of the above and replaces it.`)
+    console.log('')
+
+    const titleMismatch = existing.book.title !== book.title
+    if (titleMismatch && !force) {
+      console.error('Import aborted: ID COLLISION.')
+      console.error(`  The database has "${existing.book.title}" under id "${book.id}",`)
+      console.error(`  but this markdown file is "${book.title}".`)
+      console.error('')
+      console.error('  Importing would destroy a different book. Either:')
+      console.error(`    - change the frontmatter id in the markdown, or`)
+      console.error(`    - re-run with --force if you really mean to overwrite.`)
+      process.exit(1)
+    }
+    if (titleMismatch && force) {
+      console.log(`  --force: overwriting "${existing.book.title}" with "${book.title}" anyway.`)
+      console.log('')
+    }
+  }
 
   // 1. Upsert book
   const { error: bookErr } = await supabase

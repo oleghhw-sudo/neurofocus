@@ -68,6 +68,27 @@ function assembleBooks(
 
 export type ContentSource = 'supabase' | 'mock'
 
+/**
+ * Why the last fetch fell back to mock data. Surfaced in the reader's debug overlay
+ * so a silent degradation cannot hide again.
+ *
+ * Mock data carries NO scene annotations (no `pacing`, no `isTransition`). Falling back
+ * therefore does not merely swap the content — it flattens the paragraph-level signal:
+ * every crossfade lands on the 3000ms default and the stability threshold is never
+ * bypassed. A silent fallback masked exactly this for two months.
+ */
+export let lastFallbackReason: string | null = null
+
+function fallback<T>(scope: string, reason: string, value: T): { source: ContentSource } & { value: T } {
+  lastFallbackReason = `${scope}: ${reason}`
+  console.warn(
+    `[bookRepository] SUPABASE FAILED → MOCK FALLBACK (${scope})\n` +
+      `  reason: ${reason}\n` +
+      `  consequence: mock data has no pacing/isTransition — the scene engine runs flat.`,
+  )
+  return { source: 'mock', value }
+}
+
 export async function getBooks(): Promise<{ books: Book[]; source: ContentSource }> {
   try {
     const [booksRes, chaptersRes, paragraphsRes] = await Promise.all([
@@ -77,23 +98,28 @@ export async function getBooks(): Promise<{ books: Book[]; source: ContentSource
     ])
 
     if (booksRes.error || !booksRes.data?.length) {
-      console.log('[bookRepository] getBooks → mock (reason:', booksRes.error?.message ?? 'empty', ')')
-      return { books: booksMock, source: 'mock' }
+      return {
+        books: fallback('getBooks', booksRes.error?.message ?? 'books table empty', booksMock).value,
+        source: 'mock',
+      }
     }
     if (chaptersRes.error || paragraphsRes.error) {
-      console.log('[bookRepository] getBooks → mock (chapters/paragraphs error)')
-      return { books: booksMock, source: 'mock' }
+      const reason = chaptersRes.error?.message ?? paragraphsRes.error?.message ?? 'unknown'
+      return { books: fallback('getBooks', reason, booksMock).value, source: 'mock' }
     }
 
+    lastFallbackReason = null
     console.log(`[bookRepository] getBooks → supabase (${booksRes.data.length} books)`)
     return { books: assembleBooks(booksRes.data, chaptersRes.data ?? [], paragraphsRes.data ?? []), source: 'supabase' }
   } catch (err) {
-    console.log('[bookRepository] getBooks → mock (exception:', err, ')')
-    return { books: booksMock, source: 'mock' }
+    const reason = err instanceof Error ? err.message : String(err)
+    return { books: fallback('getBooks', reason, booksMock).value, source: 'mock' }
   }
 }
 
 export async function getBookById(id: string): Promise<{ book: Book | undefined; source: ContentSource }> {
+  const mockBook = () => booksMock.find((b) => b.id === id)
+
   try {
     const [bookRes, chaptersRes] = await Promise.all([
       supabase.from('books').select('id, title').eq('id', id).single(),
@@ -101,8 +127,15 @@ export async function getBookById(id: string): Promise<{ book: Book | undefined;
     ])
 
     if (bookRes.error || !bookRes.data) {
-      console.log('[bookRepository] getBookById → mock (reason:', bookRes.error?.message ?? 'not found', ')')
-      return { book: booksMock.find((b) => b.id === id), source: 'mock' }
+      return {
+        book: fallback('getBookById', bookRes.error?.message ?? `book "${id}" not found`, mockBook()).value,
+        source: 'mock',
+      }
+    }
+
+    // Previously unchecked — a chapters error silently produced a book with zero chapters.
+    if (chaptersRes.error) {
+      return { book: fallback('getBookById', chaptersRes.error.message, mockBook()).value, source: 'mock' }
     }
 
     const chapterIds = (chaptersRes.data ?? []).map((c) => c.id)
@@ -115,14 +148,14 @@ export async function getBookById(id: string): Promise<{ book: Book | undefined;
       : { data: [], error: null }
 
     if (paragraphsRes.error) {
-      console.log('[bookRepository] getBookById → mock (paragraphs error)')
-      return { book: booksMock.find((b) => b.id === id), source: 'mock' }
+      return { book: fallback('getBookById', paragraphsRes.error.message, mockBook()).value, source: 'mock' }
     }
 
+    lastFallbackReason = null
     console.log(`[bookRepository] getBookById(${id}) → supabase`)
     return { book: assembleBooks([bookRes.data], chaptersRes.data ?? [], paragraphsRes.data ?? [])[0], source: 'supabase' }
   } catch (err) {
-    console.log('[bookRepository] getBookById → mock (exception:', err, ')')
-    return { book: booksMock.find((b) => b.id === id), source: 'mock' }
+    const reason = err instanceof Error ? err.message : String(err)
+    return { book: fallback('getBookById', reason, mockBook()).value, source: 'mock' }
   }
 }

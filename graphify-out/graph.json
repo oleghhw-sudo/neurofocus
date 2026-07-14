@@ -1,0 +1,2366 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "next-env.d.ts",
+      "file_type": "code",
+      "source_file": "web_app/next-env.d.ts",
+      "source_location": "L1",
+      "id": "web_app_next_env_d_ts",
+      "community": 46
+    },
+    {
+      "label": "next.config.ts",
+      "file_type": "code",
+      "source_file": "web_app/next.config.ts",
+      "source_location": "L1",
+      "id": "web_app_next_config_ts",
+      "community": 47
+    },
+    {
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "web_app/src/app/layout.tsx",
+      "source_location": "L1",
+      "id": "web_app_src_app_layout_tsx",
+      "community": 7
+    },
+    {
+      "label": "RootLayout()",
+      "file_type": "code",
+      "source_file": "mobile_app/app/_layout.tsx",
+      "source_location": "L5",
+      "id": "layout_rootlayout",
+      "community": 7
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "web_app/src/app/page.tsx",
+      "source_location": "L1",
+      "id": "web_app_src_app_page_tsx",
+      "community": 17
+    },
+    {
+      "label": "Home()",
+      "file_type": "code",
+      "source_file": "web_app/src/app/page.tsx",
+      "source_location": "L10",
+      "id": "page_home",
+      "community": 17
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "web_app/src/app/privacy/page.tsx",
+      "source_location": "L1",
+      "id": "web_app_src_app_privacy_page_tsx",
+      "community": 18
+    },
+    {
+      "label": "PrivacyPage()",
+      "file_type": "code",
+      "source_file": "web_app/src/app/privacy/page.tsx",
+      "source_location": "L1",
+      "id": "page_privacypage",
+      "community": 18
+    },
+    {
+      "label": "FloatingRail.tsx",
+      "file_type": "code",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L1",
+      "id": "web_app_src_components_floatingrail_tsx",
+      "community": 1
+    },
+    {
+      "label": "FloatingRail()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L13",
+      "id": "floatingrail_floatingrail",
+      "community": 1
+    },
+    {
+      "label": "CollapseIcon()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L121",
+      "id": "floatingrail_collapseicon",
+      "community": 1
+    },
+    {
+      "label": "FocusIcon()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L129",
+      "id": "floatingrail_focusicon",
+      "community": 1
+    },
+    {
+      "label": "StoryIcon()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L141",
+      "id": "floatingrail_storyicon",
+      "community": 1
+    },
+    {
+      "label": "DeepIcon()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L151",
+      "id": "floatingrail_deepicon",
+      "community": 1
+    },
+    {
+      "label": "LibraryIcon()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L161",
+      "id": "floatingrail_libraryicon",
+      "community": 1
+    },
+    {
+      "label": "ReturnIcon()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L172",
+      "id": "floatingrail_returnicon",
+      "community": 1
+    },
+    {
+      "label": "SectionReveal.tsx",
+      "file_type": "code",
+      "source_file": "web_app/src/components/SectionReveal.tsx",
+      "source_location": "L1",
+      "id": "web_app_src_components_sectionreveal_tsx",
+      "community": 19
+    },
+    {
+      "label": "SectionReveal()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/SectionReveal.tsx",
+      "source_location": "L11",
+      "id": "sectionreveal_sectionreveal",
+      "community": 19
+    },
+    {
+      "label": "ImmersiveField.tsx",
+      "file_type": "code",
+      "source_file": "web_app/src/components/ImmersiveField.tsx",
+      "source_location": "L1",
+      "id": "web_app_src_components_immersivefield_tsx",
+      "community": 20
+    },
+    {
+      "label": "ImmersiveField()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/ImmersiveField.tsx",
+      "source_location": "L1",
+      "id": "immersivefield_immersivefield",
+      "community": 20
+    },
+    {
+      "label": "Hero.tsx",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Hero.tsx",
+      "source_location": "L1",
+      "id": "web_app_src_components_sections_hero_tsx",
+      "community": 48
+    },
+    {
+      "label": "Experience.tsx",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L1",
+      "id": "web_app_src_components_sections_experience_tsx",
+      "community": 0
+    },
+    {
+      "label": "Experience()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L4",
+      "id": "experience_experience",
+      "community": 0
+    },
+    {
+      "label": "TogglePill()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L180",
+      "id": "experience_togglepill",
+      "community": 0
+    },
+    {
+      "label": "PresetChip()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L212",
+      "id": "experience_presetchip",
+      "community": 0
+    },
+    {
+      "label": "SignalBar()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L237",
+      "id": "experience_signalbar",
+      "community": 0
+    },
+    {
+      "label": "SessionMetric()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L253",
+      "id": "experience_sessionmetric",
+      "community": 0
+    },
+    {
+      "label": "StateCard()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L266",
+      "id": "experience_statecard",
+      "community": 0
+    },
+    {
+      "label": "FocusIcon()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L320",
+      "id": "experience_focusicon",
+      "community": 0
+    },
+    {
+      "label": "StoryIcon()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L329",
+      "id": "experience_storyicon",
+      "community": 0
+    },
+    {
+      "label": "DeepIcon()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L338",
+      "id": "experience_deepicon",
+      "community": 0
+    },
+    {
+      "label": "Reader.tsx",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Reader.tsx",
+      "source_location": "L1",
+      "id": "web_app_src_components_sections_reader_tsx",
+      "community": 21
+    },
+    {
+      "label": "Reader()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Reader.tsx",
+      "source_location": "L4",
+      "id": "reader_reader",
+      "community": 21
+    },
+    {
+      "label": "Library.tsx",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Library.tsx",
+      "source_location": "L1",
+      "id": "web_app_src_components_sections_library_tsx",
+      "community": 49
+    },
+    {
+      "label": "Concept.tsx",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Concept.tsx",
+      "source_location": "L1",
+      "id": "web_app_src_components_sections_concept_tsx",
+      "community": 50
+    },
+    {
+      "label": "Closing.tsx",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Closing.tsx",
+      "source_location": "L1",
+      "id": "web_app_src_components_sections_closing_tsx",
+      "community": 8
+    },
+    {
+      "label": "Closing()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Closing.tsx",
+      "source_location": "L3",
+      "id": "closing_closing",
+      "community": 8
+    },
+    {
+      "label": "FeatureIcon()",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Closing.tsx",
+      "source_location": "L104",
+      "id": "closing_featureicon",
+      "community": 8
+    },
+    {
+      "label": "Outcome.tsx",
+      "file_type": "code",
+      "source_file": "web_app/src/components/sections/Outcome.tsx",
+      "source_location": "L1",
+      "id": "web_app_src_components_sections_outcome_tsx",
+      "community": 51
+    },
+    {
+      "label": "expo-env.d.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/expo-env.d.ts",
+      "source_location": "L1",
+      "id": "mobile_app_expo_env_d_ts",
+      "community": 52
+    },
+    {
+      "label": "metro.config.js",
+      "file_type": "code",
+      "source_file": "mobile_app/metro.config.js",
+      "source_location": "L1",
+      "id": "mobile_app_metro_config_js",
+      "community": 53
+    },
+    {
+      "label": "eslint.config.js",
+      "file_type": "code",
+      "source_file": "mobile_app/eslint.config.js",
+      "source_location": "L1",
+      "id": "mobile_app_eslint_config_js",
+      "community": 54
+    },
+    {
+      "label": "index.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/app/index.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_app_index_tsx",
+      "community": 9
+    },
+    {
+      "label": "formatReadingTime()",
+      "file_type": "code",
+      "source_file": "mobile_app/app/index.tsx",
+      "source_location": "L19",
+      "id": "index_formatreadingtime",
+      "community": 9
+    },
+    {
+      "label": "handleSignOut()",
+      "file_type": "code",
+      "source_file": "mobile_app/app/index.tsx",
+      "source_location": "L62",
+      "id": "index_handlesignout",
+      "community": 9
+    },
+    {
+      "label": "login.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/app/login.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_app_login_tsx",
+      "community": 10
+    },
+    {
+      "label": "handleSignIn()",
+      "file_type": "code",
+      "source_file": "mobile_app/app/login.tsx",
+      "source_location": "L18",
+      "id": "login_handlesignin",
+      "community": 10
+    },
+    {
+      "label": "handleSignUp()",
+      "file_type": "code",
+      "source_file": "mobile_app/app/login.tsx",
+      "source_location": "L39",
+      "id": "login_handlesignup",
+      "community": 10
+    },
+    {
+      "label": "reader.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/app/reader.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_app_reader_tsx",
+      "community": 11
+    },
+    {
+      "label": "formatTime()",
+      "file_type": "code",
+      "source_file": "mobile_app/app/reader.tsx",
+      "source_location": "L31",
+      "id": "reader_formattime",
+      "community": 11
+    },
+    {
+      "label": "formatAudioTime()",
+      "file_type": "code",
+      "source_file": "mobile_app/app/reader.tsx",
+      "source_location": "L36",
+      "id": "reader_formataudiotime",
+      "community": 11
+    },
+    {
+      "label": "library.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/app/library.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_app_library_tsx",
+      "community": 2
+    },
+    {
+      "label": "readLength()",
+      "file_type": "code",
+      "source_file": "mobile_app/app/library.tsx",
+      "source_location": "L16",
+      "id": "library_readlength",
+      "community": 2
+    },
+    {
+      "label": "relativeTime()",
+      "file_type": "code",
+      "source_file": "mobile_app/app/library.tsx",
+      "source_location": "L22",
+      "id": "library_relativetime",
+      "community": 2
+    },
+    {
+      "label": "formatReadingTime()",
+      "file_type": "code",
+      "source_file": "mobile_app/app/library.tsx",
+      "source_location": "L35",
+      "id": "library_formatreadingtime",
+      "community": 2
+    },
+    {
+      "label": "ProgressBar()",
+      "file_type": "code",
+      "source_file": "mobile_app/app/library.tsx",
+      "source_location": "L46",
+      "id": "library_progressbar",
+      "community": 2
+    },
+    {
+      "label": "SectionHeader()",
+      "file_type": "code",
+      "source_file": "mobile_app/app/library.tsx",
+      "source_location": "L69",
+      "id": "library_sectionheader",
+      "community": 2
+    },
+    {
+      "label": "env-check.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/app/env-check.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_app_env_check_tsx",
+      "community": 55
+    },
+    {
+      "label": "audio-sandbox.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/app/audio-sandbox.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_app_audio_sandbox_tsx",
+      "community": 22
+    },
+    {
+      "label": "formatTime()",
+      "file_type": "code",
+      "source_file": "mobile_app/app/audio-sandbox.tsx",
+      "source_location": "L11",
+      "id": "audio_sandbox_formattime",
+      "community": 22
+    },
+    {
+      "label": "_layout.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/app/_layout.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_app_layout_tsx",
+      "community": 7
+    },
+    {
+      "label": "reset-project.js",
+      "file_type": "code",
+      "source_file": "mobile_app/scripts/reset-project.js",
+      "source_location": "L1",
+      "id": "mobile_app_scripts_reset_project_js",
+      "community": 23
+    },
+    {
+      "label": "moveDirectories()",
+      "file_type": "code",
+      "source_file": "mobile_app/scripts/reset-project.js",
+      "source_location": "L48",
+      "id": "reset_project_movedirectories",
+      "community": 23
+    },
+    {
+      "label": "bookMock.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/mocks/bookMock.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_mocks_bookmock_ts",
+      "community": 56
+    },
+    {
+      "label": "book.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/types/book.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_types_book_ts",
+      "community": 57
+    },
+    {
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/types/index.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_types_index_ts",
+      "community": 58
+    },
+    {
+      "label": "useAudioSandbox.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/experiments/useAudioSandbox.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_experiments_useaudiosandbox_ts",
+      "community": 24
+    },
+    {
+      "label": "useAudioSandbox()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/experiments/useAudioSandbox.ts",
+      "source_location": "L21",
+      "id": "useaudiosandbox_useaudiosandbox",
+      "community": 24
+    },
+    {
+      "label": "theme.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/constants/theme.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_constants_theme_ts",
+      "community": 59
+    },
+    {
+      "label": "bookRepository.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_repositories_bookrepository_ts",
+      "community": 5
+    },
+    {
+      "label": "assembleBooks()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L30",
+      "id": "bookrepository_assemblebooks",
+      "community": 5
+    },
+    {
+      "label": "getBooks()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L71",
+      "id": "bookrepository_getbooks",
+      "community": 5
+    },
+    {
+      "label": "getBookById()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L96",
+      "id": "bookrepository_getbookbyid",
+      "community": 5
+    },
+    {
+      "label": "authRepository.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_repositories_authrepository_ts",
+      "community": 4
+    },
+    {
+      "label": "signIn()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L3",
+      "id": "authrepository_signin",
+      "community": 4
+    },
+    {
+      "label": "signUp()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L10",
+      "id": "authrepository_signup",
+      "community": 4
+    },
+    {
+      "label": "signOut()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L17",
+      "id": "authrepository_signout",
+      "community": 4
+    },
+    {
+      "label": "getSession()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L21",
+      "id": "authrepository_getsession",
+      "community": 4
+    },
+    {
+      "label": "themed-text.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/themed-text.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_themed_text_tsx",
+      "community": 25
+    },
+    {
+      "label": "ThemedText()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/themed-text.tsx",
+      "source_location": "L11",
+      "id": "themed_text_themedtext",
+      "community": 25
+    },
+    {
+      "label": "hello-wave.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/hello-wave.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_hello_wave_tsx",
+      "community": 26
+    },
+    {
+      "label": "HelloWave()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/hello-wave.tsx",
+      "source_location": "L3",
+      "id": "hello_wave_hellowave",
+      "community": 26
+    },
+    {
+      "label": "parallax-scroll-view.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/parallax-scroll-view.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_parallax_scroll_view_tsx",
+      "community": 27
+    },
+    {
+      "label": "ParallaxScrollView()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/parallax-scroll-view.tsx",
+      "source_location": "L21",
+      "id": "parallax_scroll_view_parallaxscrollview",
+      "community": 27
+    },
+    {
+      "label": "themed-view.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/themed-view.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_themed_view_tsx",
+      "community": 28
+    },
+    {
+      "label": "ThemedView()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/themed-view.tsx",
+      "source_location": "L10",
+      "id": "themed_view_themedview",
+      "community": 28
+    },
+    {
+      "label": "external-link.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/external-link.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_external_link_tsx",
+      "community": 12
+    },
+    {
+      "label": "ExternalLink()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/external-link.tsx",
+      "source_location": "L7",
+      "id": "external_link_externallink",
+      "community": 12
+    },
+    {
+      "label": "async()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/external-link.tsx",
+      "source_location": "L13",
+      "id": "external_link_async",
+      "community": 12
+    },
+    {
+      "label": "haptic-tab.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/haptic-tab.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_haptic_tab_tsx",
+      "community": 29
+    },
+    {
+      "label": "HapticTab()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/haptic-tab.tsx",
+      "source_location": "L5",
+      "id": "haptic_tab_haptictab",
+      "community": 29
+    },
+    {
+      "label": "BodyText.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/BodyText.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_ui_bodytext_tsx",
+      "community": 30
+    },
+    {
+      "label": "BodyText()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/BodyText.tsx",
+      "source_location": "L11",
+      "id": "bodytext_bodytext",
+      "community": 30
+    },
+    {
+      "label": "SurfaceCard.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/SurfaceCard.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_ui_surfacecard_tsx",
+      "community": 31
+    },
+    {
+      "label": "SurfaceCard()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/SurfaceCard.tsx",
+      "source_location": "L9",
+      "id": "surfacecard_surfacecard",
+      "community": 31
+    },
+    {
+      "label": "BottomPlayerBar.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/BottomPlayerBar.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_ui_bottomplayerbar_tsx",
+      "community": 32
+    },
+    {
+      "label": "BottomPlayerBar()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/BottomPlayerBar.tsx",
+      "source_location": "L11",
+      "id": "bottomplayerbar_bottomplayerbar",
+      "community": 32
+    },
+    {
+      "label": "BottomNav.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/BottomNav.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_ui_bottomnav_tsx",
+      "community": 60
+    },
+    {
+      "label": "PrimaryButton.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/PrimaryButton.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_ui_primarybutton_tsx",
+      "community": 33
+    },
+    {
+      "label": "PrimaryButton()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/PrimaryButton.tsx",
+      "source_location": "L9",
+      "id": "primarybutton_primarybutton",
+      "community": 33
+    },
+    {
+      "label": "Heading.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/Heading.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_ui_heading_tsx",
+      "community": 34
+    },
+    {
+      "label": "Heading()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/Heading.tsx",
+      "source_location": "L11",
+      "id": "heading_heading",
+      "community": 34
+    },
+    {
+      "label": "Chip.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/Chip.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_ui_chip_tsx",
+      "community": 35
+    },
+    {
+      "label": "Chip()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/Chip.tsx",
+      "source_location": "L10",
+      "id": "chip_chip",
+      "community": 35
+    },
+    {
+      "label": "icon-symbol.ios.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/icon-symbol.ios.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_ui_icon_symbol_ios_tsx",
+      "community": 36
+    },
+    {
+      "label": "IconSymbol()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/icon-symbol.ios.tsx",
+      "source_location": "L4",
+      "id": "icon_symbol_ios_iconsymbol",
+      "community": 36
+    },
+    {
+      "label": "icon-symbol.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/icon-symbol.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_ui_icon_symbol_tsx",
+      "community": 37
+    },
+    {
+      "label": "IconSymbol()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/icon-symbol.tsx",
+      "source_location": "L28",
+      "id": "icon_symbol_iconsymbol",
+      "community": 37
+    },
+    {
+      "label": "Screen.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/Screen.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_ui_screen_tsx",
+      "community": 38
+    },
+    {
+      "label": "Screen()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/Screen.tsx",
+      "source_location": "L5",
+      "id": "screen_screen",
+      "community": 38
+    },
+    {
+      "label": "Button.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/Button.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_ui_button_tsx",
+      "community": 39
+    },
+    {
+      "label": "Button()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/Button.tsx",
+      "source_location": "L10",
+      "id": "button_button",
+      "community": 39
+    },
+    {
+      "label": "collapsible.tsx",
+      "file_type": "code",
+      "source_file": "mobile_app/src/components/ui/collapsible.tsx",
+      "source_location": "L1",
+      "id": "mobile_app_src_components_ui_collapsible_tsx",
+      "community": 61
+    },
+    {
+      "label": "useSceneAudio.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/useSceneAudio.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_hooks_usesceneaudio_ts",
+      "community": 13
+    },
+    {
+      "label": "ramp()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/useSceneAudio.ts",
+      "source_location": "L15",
+      "id": "usesceneaudio_ramp",
+      "community": 13
+    },
+    {
+      "label": "useSceneAudio()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/useSceneAudio.ts",
+      "source_location": "L45",
+      "id": "usesceneaudio_usesceneaudio",
+      "community": 13
+    },
+    {
+      "label": "use-color-scheme.web.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/use-color-scheme.web.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_hooks_use_color_scheme_web_ts",
+      "community": 40
+    },
+    {
+      "label": "useColorScheme()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/use-color-scheme.web.ts",
+      "source_location": "L7",
+      "id": "use_color_scheme_web_usecolorscheme",
+      "community": 40
+    },
+    {
+      "label": "useSceneManager.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/useSceneManager.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_hooks_usescenemanager_ts",
+      "community": 41
+    },
+    {
+      "label": "useSceneManager()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/useSceneManager.ts",
+      "source_location": "L33",
+      "id": "usescenemanager_usescenemanager",
+      "community": 41
+    },
+    {
+      "label": "useStableSoundState.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/useStableSoundState.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_hooks_usestablesoundstate_ts",
+      "community": 42
+    },
+    {
+      "label": "useStableSoundState()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/useStableSoundState.ts",
+      "source_location": "L26",
+      "id": "usestablesoundstate_usestablesoundstate",
+      "community": 42
+    },
+    {
+      "label": "use-color-scheme.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/use-color-scheme.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_hooks_use_color_scheme_ts",
+      "community": 62
+    },
+    {
+      "label": "use-theme-color.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/use-theme-color.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_hooks_use_theme_color_ts",
+      "community": 43
+    },
+    {
+      "label": "useThemeColor()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/use-theme-color.ts",
+      "source_location": "L9",
+      "id": "use_theme_color_usethemecolor",
+      "community": 43
+    },
+    {
+      "label": "useChapterAudio.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/useChapterAudio.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_hooks_usechapteraudio_ts",
+      "community": 14
+    },
+    {
+      "label": "waitForWebAudioReady()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/useChapterAudio.ts",
+      "source_location": "L35",
+      "id": "usechapteraudio_waitforwebaudioready",
+      "community": 14
+    },
+    {
+      "label": "useChapterAudio()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/hooks/useChapterAudio.ts",
+      "source_location": "L75",
+      "id": "usechapteraudio_usechapteraudio",
+      "community": 14
+    },
+    {
+      "label": "storage.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/storage.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_lib_storage_ts",
+      "community": 15
+    },
+    {
+      "label": "getNativeStorage()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/storage.ts",
+      "source_location": "L28",
+      "id": "storage_getnativestorage",
+      "community": 15
+    },
+    {
+      "label": "getPlatformStorage()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/storage.ts",
+      "source_location": "L42",
+      "id": "storage_getplatformstorage",
+      "community": 15
+    },
+    {
+      "label": "aliasTest.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/aliasTest.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_lib_aliastest_ts",
+      "community": 63
+    },
+    {
+      "label": "sceneAssets.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/sceneAssets.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_lib_sceneassets_ts",
+      "community": 44
+    },
+    {
+      "label": "getSceneAssetUrl()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/sceneAssets.ts",
+      "source_location": "L20",
+      "id": "sceneassets_getsceneasseturl",
+      "community": 44
+    },
+    {
+      "label": "mood.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_lib_mood_ts",
+      "community": 3
+    },
+    {
+      "label": "normalizeMood()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L14",
+      "id": "mood_normalizemood",
+      "community": 3
+    },
+    {
+      "label": "clampIntensity()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L19",
+      "id": "mood_clampintensity",
+      "community": 3
+    },
+    {
+      "label": "deriveChapterMood()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L50",
+      "id": "mood_derivechaptermood",
+      "community": 3
+    },
+    {
+      "label": "getChapterMoodPreset()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L134",
+      "id": "mood_getchaptermoodpreset",
+      "community": 3
+    },
+    {
+      "label": "getEffectiveVolume()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L161",
+      "id": "mood_geteffectivevolume",
+      "community": 3
+    },
+    {
+      "label": "audioConfig.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/audioConfig.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_lib_audioconfig_ts",
+      "community": 45
+    },
+    {
+      "label": "clampVolume()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/audioConfig.ts",
+      "source_location": "L57",
+      "id": "audioconfig_clampvolume",
+      "community": 45
+    },
+    {
+      "label": "supabase.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/supabase.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_lib_supabase_ts",
+      "community": 64
+    },
+    {
+      "label": "sceneManager.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/sceneManager.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_lib_scenemanager_ts",
+      "community": 6
+    },
+    {
+      "label": "deriveSceneKey()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/sceneManager.ts",
+      "source_location": "L59",
+      "id": "scenemanager_derivescenekey",
+      "community": 6
+    },
+    {
+      "label": "deriveTransitionMs()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/sceneManager.ts",
+      "source_location": "L73",
+      "id": "scenemanager_derivetransitionms",
+      "community": 6
+    },
+    {
+      "label": "resolveScene()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/lib/sceneManager.ts",
+      "source_location": "L91",
+      "id": "scenemanager_resolvescene",
+      "community": 6
+    },
+    {
+      "label": "authSlice.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/store/authSlice.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_store_authslice_ts",
+      "community": 65
+    },
+    {
+      "label": "uiSlice.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/store/uiSlice.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_store_uislice_ts",
+      "community": 66
+    },
+    {
+      "label": "readerSlice.ts",
+      "file_type": "code",
+      "source_file": "mobile_app/src/store/readerSlice.ts",
+      "source_location": "L1",
+      "id": "mobile_app_src_store_readerslice_ts",
+      "community": 16
+    },
+    {
+      "label": "getProgress()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/store/readerSlice.ts",
+      "source_location": "L45",
+      "id": "readerslice_getprogress",
+      "community": 16
+    },
+    {
+      "label": "selectProgress()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/store/readerSlice.ts",
+      "source_location": "L50",
+      "id": "readerslice_selectprogress",
+      "community": 16
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/app/layout.tsx",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_src": "web_app_src_app_layout_tsx",
+      "_tgt": "layout_rootlayout",
+      "source": "web_app_src_app_layout_tsx",
+      "target": "layout_rootlayout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/_layout.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "mobile_app_app_layout_tsx",
+      "_tgt": "layout_rootlayout",
+      "source": "layout_rootlayout",
+      "target": "mobile_app_app_layout_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/app/page.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "web_app_src_app_page_tsx",
+      "_tgt": "page_home",
+      "source": "web_app_src_app_page_tsx",
+      "target": "page_home",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/app/privacy/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "web_app_src_app_privacy_page_tsx",
+      "_tgt": "page_privacypage",
+      "source": "web_app_src_app_privacy_page_tsx",
+      "target": "page_privacypage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "web_app_src_components_floatingrail_tsx",
+      "_tgt": "floatingrail_floatingrail",
+      "source": "web_app_src_components_floatingrail_tsx",
+      "target": "floatingrail_floatingrail",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L121",
+      "weight": 1.0,
+      "_src": "web_app_src_components_floatingrail_tsx",
+      "_tgt": "floatingrail_collapseicon",
+      "source": "web_app_src_components_floatingrail_tsx",
+      "target": "floatingrail_collapseicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L129",
+      "weight": 1.0,
+      "_src": "web_app_src_components_floatingrail_tsx",
+      "_tgt": "floatingrail_focusicon",
+      "source": "web_app_src_components_floatingrail_tsx",
+      "target": "floatingrail_focusicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L141",
+      "weight": 1.0,
+      "_src": "web_app_src_components_floatingrail_tsx",
+      "_tgt": "floatingrail_storyicon",
+      "source": "web_app_src_components_floatingrail_tsx",
+      "target": "floatingrail_storyicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L151",
+      "weight": 1.0,
+      "_src": "web_app_src_components_floatingrail_tsx",
+      "_tgt": "floatingrail_deepicon",
+      "source": "web_app_src_components_floatingrail_tsx",
+      "target": "floatingrail_deepicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L161",
+      "weight": 1.0,
+      "_src": "web_app_src_components_floatingrail_tsx",
+      "_tgt": "floatingrail_libraryicon",
+      "source": "web_app_src_components_floatingrail_tsx",
+      "target": "floatingrail_libraryicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/FloatingRail.tsx",
+      "source_location": "L172",
+      "weight": 1.0,
+      "_src": "web_app_src_components_floatingrail_tsx",
+      "_tgt": "floatingrail_returnicon",
+      "source": "web_app_src_components_floatingrail_tsx",
+      "target": "floatingrail_returnicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/SectionReveal.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "web_app_src_components_sectionreveal_tsx",
+      "_tgt": "sectionreveal_sectionreveal",
+      "source": "web_app_src_components_sectionreveal_tsx",
+      "target": "sectionreveal_sectionreveal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/ImmersiveField.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "web_app_src_components_immersivefield_tsx",
+      "_tgt": "immersivefield_immersivefield",
+      "source": "web_app_src_components_immersivefield_tsx",
+      "target": "immersivefield_immersivefield",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "web_app_src_components_sections_experience_tsx",
+      "_tgt": "experience_experience",
+      "source": "web_app_src_components_sections_experience_tsx",
+      "target": "experience_experience",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L180",
+      "weight": 1.0,
+      "_src": "web_app_src_components_sections_experience_tsx",
+      "_tgt": "experience_togglepill",
+      "source": "web_app_src_components_sections_experience_tsx",
+      "target": "experience_togglepill",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L212",
+      "weight": 1.0,
+      "_src": "web_app_src_components_sections_experience_tsx",
+      "_tgt": "experience_presetchip",
+      "source": "web_app_src_components_sections_experience_tsx",
+      "target": "experience_presetchip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L237",
+      "weight": 1.0,
+      "_src": "web_app_src_components_sections_experience_tsx",
+      "_tgt": "experience_signalbar",
+      "source": "web_app_src_components_sections_experience_tsx",
+      "target": "experience_signalbar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L253",
+      "weight": 1.0,
+      "_src": "web_app_src_components_sections_experience_tsx",
+      "_tgt": "experience_sessionmetric",
+      "source": "web_app_src_components_sections_experience_tsx",
+      "target": "experience_sessionmetric",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L266",
+      "weight": 1.0,
+      "_src": "web_app_src_components_sections_experience_tsx",
+      "_tgt": "experience_statecard",
+      "source": "web_app_src_components_sections_experience_tsx",
+      "target": "experience_statecard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L320",
+      "weight": 1.0,
+      "_src": "web_app_src_components_sections_experience_tsx",
+      "_tgt": "experience_focusicon",
+      "source": "web_app_src_components_sections_experience_tsx",
+      "target": "experience_focusicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L329",
+      "weight": 1.0,
+      "_src": "web_app_src_components_sections_experience_tsx",
+      "_tgt": "experience_storyicon",
+      "source": "web_app_src_components_sections_experience_tsx",
+      "target": "experience_storyicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/sections/Experience.tsx",
+      "source_location": "L338",
+      "weight": 1.0,
+      "_src": "web_app_src_components_sections_experience_tsx",
+      "_tgt": "experience_deepicon",
+      "source": "web_app_src_components_sections_experience_tsx",
+      "target": "experience_deepicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/sections/Reader.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "web_app_src_components_sections_reader_tsx",
+      "_tgt": "reader_reader",
+      "source": "web_app_src_components_sections_reader_tsx",
+      "target": "reader_reader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/sections/Closing.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "web_app_src_components_sections_closing_tsx",
+      "_tgt": "closing_closing",
+      "source": "web_app_src_components_sections_closing_tsx",
+      "target": "closing_closing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "web_app/src/components/sections/Closing.tsx",
+      "source_location": "L104",
+      "weight": 1.0,
+      "_src": "web_app_src_components_sections_closing_tsx",
+      "_tgt": "closing_featureicon",
+      "source": "web_app_src_components_sections_closing_tsx",
+      "target": "closing_featureicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/index.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_src": "mobile_app_app_index_tsx",
+      "_tgt": "index_formatreadingtime",
+      "source": "mobile_app_app_index_tsx",
+      "target": "index_formatreadingtime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/index.tsx",
+      "source_location": "L62",
+      "weight": 1.0,
+      "_src": "mobile_app_app_index_tsx",
+      "_tgt": "index_handlesignout",
+      "source": "mobile_app_app_index_tsx",
+      "target": "index_handlesignout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/login.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_src": "mobile_app_app_login_tsx",
+      "_tgt": "login_handlesignin",
+      "source": "mobile_app_app_login_tsx",
+      "target": "login_handlesignin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/login.tsx",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_src": "mobile_app_app_login_tsx",
+      "_tgt": "login_handlesignup",
+      "source": "mobile_app_app_login_tsx",
+      "target": "login_handlesignup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/reader.tsx",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_src": "mobile_app_app_reader_tsx",
+      "_tgt": "reader_formattime",
+      "source": "mobile_app_app_reader_tsx",
+      "target": "reader_formattime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/reader.tsx",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_src": "mobile_app_app_reader_tsx",
+      "_tgt": "reader_formataudiotime",
+      "source": "mobile_app_app_reader_tsx",
+      "target": "reader_formataudiotime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/reader.tsx",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_src": "reader_formataudiotime",
+      "_tgt": "reader_formattime",
+      "source": "reader_formattime",
+      "target": "reader_formataudiotime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/library.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_src": "mobile_app_app_library_tsx",
+      "_tgt": "library_readlength",
+      "source": "mobile_app_app_library_tsx",
+      "target": "library_readlength",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/library.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_src": "mobile_app_app_library_tsx",
+      "_tgt": "library_relativetime",
+      "source": "mobile_app_app_library_tsx",
+      "target": "library_relativetime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/library.tsx",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_src": "mobile_app_app_library_tsx",
+      "_tgt": "library_formatreadingtime",
+      "source": "mobile_app_app_library_tsx",
+      "target": "library_formatreadingtime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/library.tsx",
+      "source_location": "L46",
+      "weight": 1.0,
+      "_src": "mobile_app_app_library_tsx",
+      "_tgt": "library_progressbar",
+      "source": "mobile_app_app_library_tsx",
+      "target": "library_progressbar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/library.tsx",
+      "source_location": "L69",
+      "weight": 1.0,
+      "_src": "mobile_app_app_library_tsx",
+      "_tgt": "library_sectionheader",
+      "source": "mobile_app_app_library_tsx",
+      "target": "library_sectionheader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/app/audio-sandbox.tsx",
+      "source_location": "L74",
+      "weight": 1.0,
+      "_src": "mobile_app_app_audio_sandbox_tsx",
+      "_tgt": "audio_sandbox_formattime",
+      "source": "mobile_app_app_audio_sandbox_tsx",
+      "target": "audio_sandbox_formattime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/scripts/reset-project.js",
+      "source_location": "L48",
+      "weight": 1.0,
+      "_src": "mobile_app_scripts_reset_project_js",
+      "_tgt": "reset_project_movedirectories",
+      "source": "mobile_app_scripts_reset_project_js",
+      "target": "reset_project_movedirectories",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/experiments/useAudioSandbox.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_src": "mobile_app_src_experiments_useaudiosandbox_ts",
+      "_tgt": "useaudiosandbox_useaudiosandbox",
+      "source": "mobile_app_src_experiments_useaudiosandbox_ts",
+      "target": "useaudiosandbox_useaudiosandbox",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_src": "mobile_app_src_repositories_bookrepository_ts",
+      "_tgt": "bookrepository_assemblebooks",
+      "source": "mobile_app_src_repositories_bookrepository_ts",
+      "target": "bookrepository_assemblebooks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L71",
+      "weight": 1.0,
+      "_src": "mobile_app_src_repositories_bookrepository_ts",
+      "_tgt": "bookrepository_getbooks",
+      "source": "mobile_app_src_repositories_bookrepository_ts",
+      "target": "bookrepository_getbooks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L96",
+      "weight": 1.0,
+      "_src": "mobile_app_src_repositories_bookrepository_ts",
+      "_tgt": "bookrepository_getbookbyid",
+      "source": "mobile_app_src_repositories_bookrepository_ts",
+      "target": "bookrepository_getbookbyid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L89",
+      "weight": 1.0,
+      "_src": "bookrepository_getbooks",
+      "_tgt": "bookrepository_assemblebooks",
+      "source": "bookrepository_assemblebooks",
+      "target": "bookrepository_getbooks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_src": "bookrepository_getbookbyid",
+      "_tgt": "bookrepository_assemblebooks",
+      "source": "bookrepository_assemblebooks",
+      "target": "bookrepository_getbookbyid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "mobile_app_src_repositories_authrepository_ts",
+      "_tgt": "authrepository_signin",
+      "source": "mobile_app_src_repositories_authrepository_ts",
+      "target": "authrepository_signin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "mobile_app_src_repositories_authrepository_ts",
+      "_tgt": "authrepository_signup",
+      "source": "mobile_app_src_repositories_authrepository_ts",
+      "target": "authrepository_signup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_src": "mobile_app_src_repositories_authrepository_ts",
+      "_tgt": "authrepository_signout",
+      "source": "mobile_app_src_repositories_authrepository_ts",
+      "target": "authrepository_signout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_src": "mobile_app_src_repositories_authrepository_ts",
+      "_tgt": "authrepository_getsession",
+      "source": "mobile_app_src_repositories_authrepository_ts",
+      "target": "authrepository_getsession",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/themed-text.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_themed_text_tsx",
+      "_tgt": "themed_text_themedtext",
+      "source": "mobile_app_src_components_themed_text_tsx",
+      "target": "themed_text_themedtext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/hello-wave.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_hello_wave_tsx",
+      "_tgt": "hello_wave_hellowave",
+      "source": "mobile_app_src_components_hello_wave_tsx",
+      "target": "hello_wave_hellowave",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/parallax-scroll-view.tsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_parallax_scroll_view_tsx",
+      "_tgt": "parallax_scroll_view_parallaxscrollview",
+      "source": "mobile_app_src_components_parallax_scroll_view_tsx",
+      "target": "parallax_scroll_view_parallaxscrollview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/themed-view.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_themed_view_tsx",
+      "_tgt": "themed_view_themedview",
+      "source": "mobile_app_src_components_themed_view_tsx",
+      "target": "themed_view_themedview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/external-link.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_external_link_tsx",
+      "_tgt": "external_link_externallink",
+      "source": "mobile_app_src_components_external_link_tsx",
+      "target": "external_link_externallink",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/external-link.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_external_link_tsx",
+      "_tgt": "external_link_async",
+      "source": "mobile_app_src_components_external_link_tsx",
+      "target": "external_link_async",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/haptic-tab.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_haptic_tab_tsx",
+      "_tgt": "haptic_tab_haptictab",
+      "source": "mobile_app_src_components_haptic_tab_tsx",
+      "target": "haptic_tab_haptictab",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/ui/BodyText.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_ui_bodytext_tsx",
+      "_tgt": "bodytext_bodytext",
+      "source": "mobile_app_src_components_ui_bodytext_tsx",
+      "target": "bodytext_bodytext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/ui/SurfaceCard.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_ui_surfacecard_tsx",
+      "_tgt": "surfacecard_surfacecard",
+      "source": "mobile_app_src_components_ui_surfacecard_tsx",
+      "target": "surfacecard_surfacecard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/ui/BottomPlayerBar.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_ui_bottomplayerbar_tsx",
+      "_tgt": "bottomplayerbar_bottomplayerbar",
+      "source": "mobile_app_src_components_ui_bottomplayerbar_tsx",
+      "target": "bottomplayerbar_bottomplayerbar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/ui/PrimaryButton.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_ui_primarybutton_tsx",
+      "_tgt": "primarybutton_primarybutton",
+      "source": "mobile_app_src_components_ui_primarybutton_tsx",
+      "target": "primarybutton_primarybutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/ui/Heading.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_ui_heading_tsx",
+      "_tgt": "heading_heading",
+      "source": "mobile_app_src_components_ui_heading_tsx",
+      "target": "heading_heading",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/ui/Chip.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_ui_chip_tsx",
+      "_tgt": "chip_chip",
+      "source": "mobile_app_src_components_ui_chip_tsx",
+      "target": "chip_chip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/ui/icon-symbol.ios.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_ui_icon_symbol_ios_tsx",
+      "_tgt": "icon_symbol_ios_iconsymbol",
+      "source": "mobile_app_src_components_ui_icon_symbol_ios_tsx",
+      "target": "icon_symbol_ios_iconsymbol",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/ui/icon-symbol.tsx",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_ui_icon_symbol_tsx",
+      "_tgt": "icon_symbol_iconsymbol",
+      "source": "mobile_app_src_components_ui_icon_symbol_tsx",
+      "target": "icon_symbol_iconsymbol",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/ui/Screen.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_ui_screen_tsx",
+      "_tgt": "screen_screen",
+      "source": "mobile_app_src_components_ui_screen_tsx",
+      "target": "screen_screen",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/components/ui/Button.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "mobile_app_src_components_ui_button_tsx",
+      "_tgt": "button_button",
+      "source": "mobile_app_src_components_ui_button_tsx",
+      "target": "button_button",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/hooks/useSceneAudio.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "mobile_app_src_hooks_usesceneaudio_ts",
+      "_tgt": "usesceneaudio_ramp",
+      "source": "mobile_app_src_hooks_usesceneaudio_ts",
+      "target": "usesceneaudio_ramp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/hooks/useSceneAudio.ts",
+      "source_location": "L45",
+      "weight": 1.0,
+      "_src": "mobile_app_src_hooks_usesceneaudio_ts",
+      "_tgt": "usesceneaudio_usesceneaudio",
+      "source": "mobile_app_src_hooks_usesceneaudio_ts",
+      "target": "usesceneaudio_usesceneaudio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/hooks/use-color-scheme.web.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_src": "mobile_app_src_hooks_use_color_scheme_web_ts",
+      "_tgt": "use_color_scheme_web_usecolorscheme",
+      "source": "mobile_app_src_hooks_use_color_scheme_web_ts",
+      "target": "use_color_scheme_web_usecolorscheme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/hooks/useSceneManager.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_src": "mobile_app_src_hooks_usescenemanager_ts",
+      "_tgt": "usescenemanager_usescenemanager",
+      "source": "mobile_app_src_hooks_usescenemanager_ts",
+      "target": "usescenemanager_usescenemanager",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/hooks/useStableSoundState.ts",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_src": "mobile_app_src_hooks_usestablesoundstate_ts",
+      "_tgt": "usestablesoundstate_usestablesoundstate",
+      "source": "mobile_app_src_hooks_usestablesoundstate_ts",
+      "target": "usestablesoundstate_usestablesoundstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/hooks/use-theme-color.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "mobile_app_src_hooks_use_theme_color_ts",
+      "_tgt": "use_theme_color_usethemecolor",
+      "source": "mobile_app_src_hooks_use_theme_color_ts",
+      "target": "use_theme_color_usethemecolor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/hooks/useChapterAudio.ts",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_src": "mobile_app_src_hooks_usechapteraudio_ts",
+      "_tgt": "usechapteraudio_waitforwebaudioready",
+      "source": "mobile_app_src_hooks_usechapteraudio_ts",
+      "target": "usechapteraudio_waitforwebaudioready",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/hooks/useChapterAudio.ts",
+      "source_location": "L75",
+      "weight": 1.0,
+      "_src": "mobile_app_src_hooks_usechapteraudio_ts",
+      "_tgt": "usechapteraudio_usechapteraudio",
+      "source": "mobile_app_src_hooks_usechapteraudio_ts",
+      "target": "usechapteraudio_usechapteraudio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/storage.ts",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_src": "mobile_app_src_lib_storage_ts",
+      "_tgt": "storage_getnativestorage",
+      "source": "mobile_app_src_lib_storage_ts",
+      "target": "storage_getnativestorage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/storage.ts",
+      "source_location": "L42",
+      "weight": 1.0,
+      "_src": "mobile_app_src_lib_storage_ts",
+      "_tgt": "storage_getplatformstorage",
+      "source": "mobile_app_src_lib_storage_ts",
+      "target": "storage_getplatformstorage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/storage.ts",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_src": "storage_getplatformstorage",
+      "_tgt": "storage_getnativestorage",
+      "source": "storage_getnativestorage",
+      "target": "storage_getplatformstorage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/sceneAssets.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_src": "mobile_app_src_lib_sceneassets_ts",
+      "_tgt": "sceneassets_getsceneasseturl",
+      "source": "mobile_app_src_lib_sceneassets_ts",
+      "target": "sceneassets_getsceneasseturl",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_src": "mobile_app_src_lib_mood_ts",
+      "_tgt": "mood_normalizemood",
+      "source": "mobile_app_src_lib_mood_ts",
+      "target": "mood_normalizemood",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_src": "mobile_app_src_lib_mood_ts",
+      "_tgt": "mood_clampintensity",
+      "source": "mobile_app_src_lib_mood_ts",
+      "target": "mood_clampintensity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L50",
+      "weight": 1.0,
+      "_src": "mobile_app_src_lib_mood_ts",
+      "_tgt": "mood_derivechaptermood",
+      "source": "mobile_app_src_lib_mood_ts",
+      "target": "mood_derivechaptermood",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L134",
+      "weight": 1.0,
+      "_src": "mobile_app_src_lib_mood_ts",
+      "_tgt": "mood_getchaptermoodpreset",
+      "source": "mobile_app_src_lib_mood_ts",
+      "target": "mood_getchaptermoodpreset",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L161",
+      "weight": 1.0,
+      "_src": "mobile_app_src_lib_mood_ts",
+      "_tgt": "mood_geteffectivevolume",
+      "source": "mobile_app_src_lib_mood_ts",
+      "target": "mood_geteffectivevolume",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L57",
+      "weight": 1.0,
+      "_src": "mood_derivechaptermood",
+      "_tgt": "mood_normalizemood",
+      "source": "mood_normalizemood",
+      "target": "mood_derivechaptermood",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_src": "mood_derivechaptermood",
+      "_tgt": "mood_clampintensity",
+      "source": "mood_clampintensity",
+      "target": "mood_derivechaptermood",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/mood.ts",
+      "source_location": "L135",
+      "weight": 1.0,
+      "_src": "mood_getchaptermoodpreset",
+      "_tgt": "mood_derivechaptermood",
+      "source": "mood_derivechaptermood",
+      "target": "mood_getchaptermoodpreset",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/audioConfig.ts",
+      "source_location": "L57",
+      "weight": 1.0,
+      "_src": "mobile_app_src_lib_audioconfig_ts",
+      "_tgt": "audioconfig_clampvolume",
+      "source": "mobile_app_src_lib_audioconfig_ts",
+      "target": "audioconfig_clampvolume",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/sceneManager.ts",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_src": "mobile_app_src_lib_scenemanager_ts",
+      "_tgt": "scenemanager_derivescenekey",
+      "source": "mobile_app_src_lib_scenemanager_ts",
+      "target": "scenemanager_derivescenekey",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/sceneManager.ts",
+      "source_location": "L73",
+      "weight": 1.0,
+      "_src": "mobile_app_src_lib_scenemanager_ts",
+      "_tgt": "scenemanager_derivetransitionms",
+      "source": "mobile_app_src_lib_scenemanager_ts",
+      "target": "scenemanager_derivetransitionms",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/sceneManager.ts",
+      "source_location": "L91",
+      "weight": 1.0,
+      "_src": "mobile_app_src_lib_scenemanager_ts",
+      "_tgt": "scenemanager_resolvescene",
+      "source": "mobile_app_src_lib_scenemanager_ts",
+      "target": "scenemanager_resolvescene",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/sceneManager.ts",
+      "source_location": "L93",
+      "weight": 1.0,
+      "_src": "scenemanager_resolvescene",
+      "_tgt": "scenemanager_derivescenekey",
+      "source": "scenemanager_derivescenekey",
+      "target": "scenemanager_resolvescene",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/lib/sceneManager.ts",
+      "source_location": "L97",
+      "weight": 1.0,
+      "_src": "scenemanager_resolvescene",
+      "_tgt": "scenemanager_derivetransitionms",
+      "source": "scenemanager_derivetransitionms",
+      "target": "scenemanager_resolvescene",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/store/readerSlice.ts",
+      "source_location": "L45",
+      "weight": 1.0,
+      "_src": "mobile_app_src_store_readerslice_ts",
+      "_tgt": "readerslice_getprogress",
+      "source": "mobile_app_src_store_readerslice_ts",
+      "target": "readerslice_getprogress",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/store/readerSlice.ts",
+      "source_location": "L50",
+      "weight": 1.0,
+      "_src": "mobile_app_src_store_readerslice_ts",
+      "_tgt": "readerslice_selectprogress",
+      "source": "mobile_app_src_store_readerslice_ts",
+      "target": "readerslice_selectprogress",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/store/readerSlice.ts",
+      "source_location": "L51",
+      "weight": 1.0,
+      "_src": "readerslice_selectprogress",
+      "_tgt": "readerslice_getprogress",
+      "source": "readerslice_getprogress",
+      "target": "readerslice_selectprogress",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
