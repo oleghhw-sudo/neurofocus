@@ -1,0 +1,23 @@
+# NeuroFocus Website Rules
+
+- Working root: web_app/.
+- Repo root is one level above: NeuroFocus/.
+- Do not modify mobile_app/ unless explicitly requested.
+- This is a marketing/landing website, not a web version of the mobile app.
+- Framework: Next.js (App Router) with TypeScript.
+- Styling: Tailwind CSS v4. No CSS modules. No styled-components.
+- Typography: Noto Serif for display/headlines. Manrope for body/labels.
+- Do not use Noto Serif for dense body text or small UI labels.
+- Use italic Noto Serif for emotional emphasis keywords only.
+- Design tokens live in globals.css @theme block. Keep them centralized.
+- No 1px solid borders. Use tonal surface layering for separation.
+- No pure black (#000000). Use on-surface (#313330).
+- No sharp corners. Default to rounded-xl (1rem) or rounded-2xl.
+- No "bounce" or "pop" animations. Only glide/fade transitions.
+- CTA style: pill-shaped, muted sage fill, bracket label syntax.
+- Prefer narrow content columns for editorial text (~640px max).
+- Generous vertical spacing between sections (80-120px).
+- No backend, CMS, auth, or database.
+- Keep images in public/images/.
+- Keep components in src/components/.
+- Keep section components in src/components/sections/.

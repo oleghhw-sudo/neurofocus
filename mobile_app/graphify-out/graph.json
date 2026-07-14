@@ -1,0 +1,2052 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "content_pipeline",
+        "label": "Content Authoring and Import Pipeline",
+        "nodes": [
+          "content_markdown_format",
+          "content_import_script",
+          "content_supabase_backend",
+          "echoes_book",
+          "content_mood_intensity"
+        ],
+        "relation": "participate_in",
+        "confidence": "EXTRACTED",
+        "confidence_score": 0.95,
+        "source_file": "content/README.md"
+      },
+      {
+        "id": "app_branding_icons",
+        "label": "App Branding Icon Suite",
+        "nodes": [
+          "icon_app",
+          "icon_favicon",
+          "icon_android_foreground",
+          "icon_android_background",
+          "icon_android_monochrome",
+          "icon_splash"
+        ],
+        "relation": "form",
+        "confidence": "INFERRED",
+        "confidence_score": 0.9,
+        "source_file": "assets/images/icon.png"
+      },
+      {
+        "id": "architecture_decisions",
+        "label": "Architecture and Convention Decisions",
+        "nodes": [
+          "claude_expo_react_native",
+          "claude_nativewind",
+          "claude_zustand",
+          "claude_supabase_env",
+          "claude_parastoo_font",
+          "claude_typed_adapters"
+        ],
+        "relation": "form",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "CLAUDE.md"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "label": "expo-env.d.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/expo-env.d.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_expo_env_d_ts",
+      "community": 34
+    },
+    {
+      "label": "metro.config.js",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/metro.config.js",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_metro_config_js",
+      "community": 35
+    },
+    {
+      "label": "eslint.config.js",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/eslint.config.js",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_eslint_config_js",
+      "community": 36
+    },
+    {
+      "label": "index.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/index.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_index_tsx",
+      "community": 5
+    },
+    {
+      "label": "formatReadingTime()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/index.tsx",
+      "source_location": "L19",
+      "id": "index_formatreadingtime",
+      "community": 5
+    },
+    {
+      "label": "handleSignOut()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/index.tsx",
+      "source_location": "L62",
+      "id": "index_handlesignout",
+      "community": 5
+    },
+    {
+      "label": "login.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/login.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_login_tsx",
+      "community": 6
+    },
+    {
+      "label": "handleSignIn()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/login.tsx",
+      "source_location": "L18",
+      "id": "login_handlesignin",
+      "community": 6
+    },
+    {
+      "label": "handleSignUp()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/login.tsx",
+      "source_location": "L39",
+      "id": "login_handlesignup",
+      "community": 6
+    },
+    {
+      "label": "reader.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/reader.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_reader_tsx",
+      "community": 11
+    },
+    {
+      "label": "formatAudioTime()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/reader.tsx",
+      "source_location": "L22",
+      "id": "reader_formataudiotime",
+      "community": 11
+    },
+    {
+      "label": "library.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/library.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_library_tsx",
+      "community": 37
+    },
+    {
+      "label": "env-check.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/env-check.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_env_check_tsx",
+      "community": 38
+    },
+    {
+      "label": "audio-sandbox.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/audio-sandbox.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_audio_sandbox_tsx",
+      "community": 12
+    },
+    {
+      "label": "formatTime()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/audio-sandbox.tsx",
+      "source_location": "L11",
+      "id": "audio_sandbox_formattime",
+      "community": 12
+    },
+    {
+      "label": "_layout.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/_layout.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_layout_tsx",
+      "community": 13
+    },
+    {
+      "label": "RootLayout()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/_layout.tsx",
+      "source_location": "L5",
+      "id": "layout_rootlayout",
+      "community": 13
+    },
+    {
+      "label": "reset-project.js",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/scripts/reset-project.js",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_scripts_reset_project_js",
+      "community": 14
+    },
+    {
+      "label": "moveDirectories()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/scripts/reset-project.js",
+      "source_location": "L48",
+      "id": "reset_project_movedirectories",
+      "community": 14
+    },
+    {
+      "label": "bookMock.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/mocks/bookMock.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_mocks_bookmock_ts",
+      "community": 39
+    },
+    {
+      "label": "book.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/types/book.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_types_book_ts",
+      "community": 40
+    },
+    {
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/types/index.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_types_index_ts",
+      "community": 41
+    },
+    {
+      "label": "useAudioSandbox.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/experiments/useAudioSandbox.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_experiments_useaudiosandbox_ts",
+      "community": 15
+    },
+    {
+      "label": "useAudioSandbox()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/experiments/useAudioSandbox.ts",
+      "source_location": "L21",
+      "id": "useaudiosandbox_useaudiosandbox",
+      "community": 15
+    },
+    {
+      "label": "theme.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/constants/theme.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_constants_theme_ts",
+      "community": 42
+    },
+    {
+      "label": "bookRepository.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_bookrepository_ts",
+      "community": 3
+    },
+    {
+      "label": "assembleBooks()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L27",
+      "id": "bookrepository_assemblebooks",
+      "community": 3
+    },
+    {
+      "label": "getBooks()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L60",
+      "id": "bookrepository_getbooks",
+      "community": 3
+    },
+    {
+      "label": "getBookById()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L85",
+      "id": "bookrepository_getbookbyid",
+      "community": 3
+    },
+    {
+      "label": "authRepository.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_authrepository_ts",
+      "community": 2
+    },
+    {
+      "label": "signIn()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L3",
+      "id": "authrepository_signin",
+      "community": 2
+    },
+    {
+      "label": "signUp()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L10",
+      "id": "authrepository_signup",
+      "community": 2
+    },
+    {
+      "label": "signOut()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L17",
+      "id": "authrepository_signout",
+      "community": 2
+    },
+    {
+      "label": "getSession()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L21",
+      "id": "authrepository_getsession",
+      "community": 2
+    },
+    {
+      "label": "themed-text.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/themed-text.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_themed_text_tsx",
+      "community": 16
+    },
+    {
+      "label": "ThemedText()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/themed-text.tsx",
+      "source_location": "L11",
+      "id": "themed_text_themedtext",
+      "community": 16
+    },
+    {
+      "label": "hello-wave.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/hello-wave.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_hello_wave_tsx",
+      "community": 17
+    },
+    {
+      "label": "HelloWave()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/hello-wave.tsx",
+      "source_location": "L3",
+      "id": "hello_wave_hellowave",
+      "community": 17
+    },
+    {
+      "label": "parallax-scroll-view.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/parallax-scroll-view.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_parallax_scroll_view_tsx",
+      "community": 18
+    },
+    {
+      "label": "ParallaxScrollView()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/parallax-scroll-view.tsx",
+      "source_location": "L21",
+      "id": "parallax_scroll_view_parallaxscrollview",
+      "community": 18
+    },
+    {
+      "label": "themed-view.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/themed-view.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_themed_view_tsx",
+      "community": 19
+    },
+    {
+      "label": "ThemedView()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/themed-view.tsx",
+      "source_location": "L10",
+      "id": "themed_view_themedview",
+      "community": 19
+    },
+    {
+      "label": "external-link.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/external-link.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_external_link_tsx",
+      "community": 7
+    },
+    {
+      "label": "ExternalLink()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/external-link.tsx",
+      "source_location": "L7",
+      "id": "external_link_externallink",
+      "community": 7
+    },
+    {
+      "label": "async()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/external-link.tsx",
+      "source_location": "L13",
+      "id": "external_link_async",
+      "community": 7
+    },
+    {
+      "label": "haptic-tab.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/haptic-tab.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_haptic_tab_tsx",
+      "community": 20
+    },
+    {
+      "label": "HapticTab()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/haptic-tab.tsx",
+      "source_location": "L5",
+      "id": "haptic_tab_haptictab",
+      "community": 20
+    },
+    {
+      "label": "BodyText.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/BodyText.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_bodytext_tsx",
+      "community": 21
+    },
+    {
+      "label": "BodyText()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/BodyText.tsx",
+      "source_location": "L11",
+      "id": "bodytext_bodytext",
+      "community": 21
+    },
+    {
+      "label": "SurfaceCard.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/SurfaceCard.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_surfacecard_tsx",
+      "community": 22
+    },
+    {
+      "label": "SurfaceCard()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/SurfaceCard.tsx",
+      "source_location": "L9",
+      "id": "surfacecard_surfacecard",
+      "community": 22
+    },
+    {
+      "label": "BottomPlayerBar.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/BottomPlayerBar.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_bottomplayerbar_tsx",
+      "community": 23
+    },
+    {
+      "label": "BottomPlayerBar()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/BottomPlayerBar.tsx",
+      "source_location": "L11",
+      "id": "bottomplayerbar_bottomplayerbar",
+      "community": 23
+    },
+    {
+      "label": "BottomNav.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/BottomNav.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_bottomnav_tsx",
+      "community": 43
+    },
+    {
+      "label": "PrimaryButton.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/PrimaryButton.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_primarybutton_tsx",
+      "community": 24
+    },
+    {
+      "label": "PrimaryButton()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/PrimaryButton.tsx",
+      "source_location": "L9",
+      "id": "primarybutton_primarybutton",
+      "community": 24
+    },
+    {
+      "label": "Heading.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/Heading.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_heading_tsx",
+      "community": 25
+    },
+    {
+      "label": "Heading()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/Heading.tsx",
+      "source_location": "L11",
+      "id": "heading_heading",
+      "community": 25
+    },
+    {
+      "label": "Chip.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/Chip.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_chip_tsx",
+      "community": 26
+    },
+    {
+      "label": "Chip()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/Chip.tsx",
+      "source_location": "L10",
+      "id": "chip_chip",
+      "community": 26
+    },
+    {
+      "label": "icon-symbol.ios.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/icon-symbol.ios.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_icon_symbol_ios_tsx",
+      "community": 27
+    },
+    {
+      "label": "IconSymbol()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/icon-symbol.ios.tsx",
+      "source_location": "L4",
+      "id": "icon_symbol_ios_iconsymbol",
+      "community": 27
+    },
+    {
+      "label": "icon-symbol.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/icon-symbol.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_icon_symbol_tsx",
+      "community": 28
+    },
+    {
+      "label": "IconSymbol()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/icon-symbol.tsx",
+      "source_location": "L28",
+      "id": "icon_symbol_iconsymbol",
+      "community": 28
+    },
+    {
+      "label": "Screen.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/Screen.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_screen_tsx",
+      "community": 29
+    },
+    {
+      "label": "Screen()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/Screen.tsx",
+      "source_location": "L5",
+      "id": "screen_screen",
+      "community": 29
+    },
+    {
+      "label": "Button.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/Button.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_button_tsx",
+      "community": 30
+    },
+    {
+      "label": "Button()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/Button.tsx",
+      "source_location": "L10",
+      "id": "button_button",
+      "community": 30
+    },
+    {
+      "label": "collapsible.tsx",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/collapsible.tsx",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_collapsible_tsx",
+      "community": 44
+    },
+    {
+      "label": "use-color-scheme.web.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/hooks/use-color-scheme.web.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_hooks_use_color_scheme_web_ts",
+      "community": 31
+    },
+    {
+      "label": "useColorScheme()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/hooks/use-color-scheme.web.ts",
+      "source_location": "L7",
+      "id": "use_color_scheme_web_usecolorscheme",
+      "community": 31
+    },
+    {
+      "label": "use-color-scheme.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/hooks/use-color-scheme.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_hooks_use_color_scheme_ts",
+      "community": 45
+    },
+    {
+      "label": "use-theme-color.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/hooks/use-theme-color.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_hooks_use_theme_color_ts",
+      "community": 32
+    },
+    {
+      "label": "useThemeColor()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/hooks/use-theme-color.ts",
+      "source_location": "L9",
+      "id": "use_theme_color_usethemecolor",
+      "community": 32
+    },
+    {
+      "label": "useChapterAudio.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/hooks/useChapterAudio.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_hooks_usechapteraudio_ts",
+      "community": 8
+    },
+    {
+      "label": "waitForWebAudioReady()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/hooks/useChapterAudio.ts",
+      "source_location": "L31",
+      "id": "usechapteraudio_waitforwebaudioready",
+      "community": 8
+    },
+    {
+      "label": "useChapterAudio()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/hooks/useChapterAudio.ts",
+      "source_location": "L68",
+      "id": "usechapteraudio_usechapteraudio",
+      "community": 8
+    },
+    {
+      "label": "storage.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/lib/storage.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_lib_storage_ts",
+      "community": 9
+    },
+    {
+      "label": "getNativeStorage()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/lib/storage.ts",
+      "source_location": "L28",
+      "id": "storage_getnativestorage",
+      "community": 9
+    },
+    {
+      "label": "getPlatformStorage()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/lib/storage.ts",
+      "source_location": "L42",
+      "id": "storage_getplatformstorage",
+      "community": 9
+    },
+    {
+      "label": "aliasTest.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/lib/aliasTest.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_lib_aliastest_ts",
+      "community": 46
+    },
+    {
+      "label": "supabase.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/lib/supabase.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_lib_supabase_ts",
+      "community": 47
+    },
+    {
+      "label": "authSlice.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/store/authSlice.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_store_authslice_ts",
+      "community": 48
+    },
+    {
+      "label": "uiSlice.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/store/uiSlice.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_store_uislice_ts",
+      "community": 49
+    },
+    {
+      "label": "readerSlice.ts",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/store/readerSlice.ts",
+      "source_location": "L1",
+      "id": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_store_readerslice_ts",
+      "community": 10
+    },
+    {
+      "label": "getProgress()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/store/readerSlice.ts",
+      "source_location": "L30",
+      "id": "readerslice_getprogress",
+      "community": 10
+    },
+    {
+      "label": "selectProgress()",
+      "file_type": "code",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/store/readerSlice.ts",
+      "source_location": "L35",
+      "id": "readerslice_selectprogress",
+      "community": 10
+    },
+    {
+      "label": "NeuroFocus Expo App",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "readme_expo_app",
+      "community": 1
+    },
+    {
+      "label": "NeuroFocus Mobile Rules (CLAUDE.md)",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "claude_neurofocus_rules",
+      "community": 1
+    },
+    {
+      "label": "Expo / React Native Architecture",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "line 3",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "claude_expo_react_native",
+      "community": 1
+    },
+    {
+      "label": "NativeWind Styling Rule",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "line 6",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "claude_nativewind",
+      "community": 1
+    },
+    {
+      "label": "Zustand Slices State Management",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "line 11",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "claude_zustand",
+      "community": 1
+    },
+    {
+      "label": "Supabase Environment Config",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "line 14",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "claude_supabase_env",
+      "community": 0
+    },
+    {
+      "label": "Parastoo Font Usage Rule",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "line 17-19",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "claude_parastoo_font",
+      "community": 1
+    },
+    {
+      "label": "Graphify Knowledge Graph Integration",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "line 21-28",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "claude_graphify_integration",
+      "community": 1
+    },
+    {
+      "label": "Sandbox Experiments Isolation Rule",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "line 12-13",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "claude_sandbox_rule",
+      "community": 1
+    },
+    {
+      "label": "Typed Adapters/Repositories Data Rule",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "line 9-10",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "claude_typed_adapters",
+      "community": 1
+    },
+    {
+      "label": "Content Workflow (Book Import)",
+      "file_type": "document",
+      "source_file": "content/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "content_readme_workflow",
+      "community": 0
+    },
+    {
+      "label": "import-book.mjs Script",
+      "file_type": "document",
+      "source_file": "content/README.md",
+      "source_location": "line 53-60",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "content_import_script",
+      "community": 0
+    },
+    {
+      "label": "Supabase Backend for Content",
+      "file_type": "document",
+      "source_file": "content/README.md",
+      "source_location": "line 7-15",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "content_supabase_backend",
+      "community": 0
+    },
+    {
+      "label": "Book Markdown Format Spec",
+      "file_type": "document",
+      "source_file": "content/README.md",
+      "source_location": "line 22-48",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "content_markdown_format",
+      "community": 0
+    },
+    {
+      "label": "Mood and Intensity Paragraph Metadata",
+      "file_type": "document",
+      "source_file": "content/README.md",
+      "source_location": "line 68-72",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "content_mood_intensity",
+      "community": 0
+    },
+    {
+      "label": "Echoes of Perception (Book)",
+      "file_type": "document",
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "echoes_book",
+      "community": 0
+    },
+    {
+      "label": "Chapter: The Listening Eye",
+      "file_type": "document",
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": "line 6",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "echoes_ch1_listening_eye",
+      "community": 0
+    },
+    {
+      "label": "Chapter: The Space Between Pages",
+      "file_type": "document",
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": "line 14",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "echoes_ch2_space_between",
+      "community": 0
+    },
+    {
+      "label": "Chapter: Returning to the Surface",
+      "file_type": "document",
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": "line 23",
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "echoes_ch3_returning_surface",
+      "community": 0
+    },
+    {
+      "label": "Focused Attention (Reading Concept)",
+      "file_type": "document",
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "concept_focused_attention",
+      "community": 0
+    },
+    {
+      "label": "Deep Reading Practice",
+      "file_type": "document",
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "concept_deep_reading",
+      "community": 0
+    },
+    {
+      "label": "App Icon (Blue Chevron/Arrow)",
+      "file_type": "image",
+      "source_file": "assets/images/icon.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "icon_app",
+      "community": 4
+    },
+    {
+      "label": "React Logo",
+      "file_type": "image",
+      "source_file": "assets/images/react-logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "icon_react_logo",
+      "community": 33
+    },
+    {
+      "label": "Partial React Logo (Cropped)",
+      "file_type": "image",
+      "source_file": "assets/images/partial-react-logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "icon_partial_react",
+      "community": 33
+    },
+    {
+      "label": "Splash Screen Icon (Concentric Circles Grid)",
+      "file_type": "image",
+      "source_file": "assets/images/splash-icon.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "icon_splash",
+      "community": 50
+    },
+    {
+      "label": "Favicon (Small Blue Chevron)",
+      "file_type": "image",
+      "source_file": "assets/images/favicon.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "icon_favicon",
+      "community": 4
+    },
+    {
+      "label": "Android Foreground Icon (Blue Chevron)",
+      "file_type": "image",
+      "source_file": "assets/images/android-icon-foreground.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "icon_android_foreground",
+      "community": 4
+    },
+    {
+      "label": "Android Background Icon (Geometric Blueprint)",
+      "file_type": "image",
+      "source_file": "assets/images/android-icon-background.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "icon_android_background",
+      "community": 51
+    },
+    {
+      "label": "Android Monochrome Icon (Gray Chevron)",
+      "file_type": "image",
+      "source_file": "assets/images/android-icon-monochrome.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-12",
+      "author": null,
+      "contributor": null,
+      "id": "icon_android_monochrome",
+      "community": 4
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/index.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_index_tsx",
+      "_tgt": "index_formatreadingtime",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_index_tsx",
+      "target": "index_formatreadingtime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/index.tsx",
+      "source_location": "L62",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_index_tsx",
+      "_tgt": "index_handlesignout",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_index_tsx",
+      "target": "index_handlesignout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/login.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_login_tsx",
+      "_tgt": "login_handlesignin",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_login_tsx",
+      "target": "login_handlesignin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/login.tsx",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_login_tsx",
+      "_tgt": "login_handlesignup",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_login_tsx",
+      "target": "login_handlesignup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/reader.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_reader_tsx",
+      "_tgt": "reader_formataudiotime",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_reader_tsx",
+      "target": "reader_formataudiotime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/audio-sandbox.tsx",
+      "source_location": "L74",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_audio_sandbox_tsx",
+      "_tgt": "audio_sandbox_formattime",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_audio_sandbox_tsx",
+      "target": "audio_sandbox_formattime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/app/_layout.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_layout_tsx",
+      "_tgt": "layout_rootlayout",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_app_layout_tsx",
+      "target": "layout_rootlayout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/scripts/reset-project.js",
+      "source_location": "L48",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_scripts_reset_project_js",
+      "_tgt": "reset_project_movedirectories",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_scripts_reset_project_js",
+      "target": "reset_project_movedirectories",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/experiments/useAudioSandbox.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_experiments_useaudiosandbox_ts",
+      "_tgt": "useaudiosandbox_useaudiosandbox",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_experiments_useaudiosandbox_ts",
+      "target": "useaudiosandbox_useaudiosandbox",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_bookrepository_ts",
+      "_tgt": "bookrepository_assemblebooks",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_bookrepository_ts",
+      "target": "bookrepository_assemblebooks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L60",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_bookrepository_ts",
+      "_tgt": "bookrepository_getbooks",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_bookrepository_ts",
+      "target": "bookrepository_getbooks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_bookrepository_ts",
+      "_tgt": "bookrepository_getbookbyid",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_bookrepository_ts",
+      "target": "bookrepository_getbookbyid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L78",
+      "weight": 1.0,
+      "_src": "bookrepository_getbooks",
+      "_tgt": "bookrepository_assemblebooks",
+      "source": "bookrepository_assemblebooks",
+      "target": "bookrepository_getbooks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/bookRepository.ts",
+      "source_location": "L112",
+      "weight": 1.0,
+      "_src": "bookrepository_getbookbyid",
+      "_tgt": "bookrepository_assemblebooks",
+      "source": "bookrepository_assemblebooks",
+      "target": "bookrepository_getbookbyid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_authrepository_ts",
+      "_tgt": "authrepository_signin",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_authrepository_ts",
+      "target": "authrepository_signin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_authrepository_ts",
+      "_tgt": "authrepository_signup",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_authrepository_ts",
+      "target": "authrepository_signup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_authrepository_ts",
+      "_tgt": "authrepository_signout",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_authrepository_ts",
+      "target": "authrepository_signout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/repositories/authRepository.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_authrepository_ts",
+      "_tgt": "authrepository_getsession",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_repositories_authrepository_ts",
+      "target": "authrepository_getsession",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/themed-text.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_themed_text_tsx",
+      "_tgt": "themed_text_themedtext",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_themed_text_tsx",
+      "target": "themed_text_themedtext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/hello-wave.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_hello_wave_tsx",
+      "_tgt": "hello_wave_hellowave",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_hello_wave_tsx",
+      "target": "hello_wave_hellowave",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/parallax-scroll-view.tsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_parallax_scroll_view_tsx",
+      "_tgt": "parallax_scroll_view_parallaxscrollview",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_parallax_scroll_view_tsx",
+      "target": "parallax_scroll_view_parallaxscrollview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/themed-view.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_themed_view_tsx",
+      "_tgt": "themed_view_themedview",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_themed_view_tsx",
+      "target": "themed_view_themedview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/external-link.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_external_link_tsx",
+      "_tgt": "external_link_externallink",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_external_link_tsx",
+      "target": "external_link_externallink",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/external-link.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_external_link_tsx",
+      "_tgt": "external_link_async",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_external_link_tsx",
+      "target": "external_link_async",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/haptic-tab.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_haptic_tab_tsx",
+      "_tgt": "haptic_tab_haptictab",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_haptic_tab_tsx",
+      "target": "haptic_tab_haptictab",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/BodyText.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_bodytext_tsx",
+      "_tgt": "bodytext_bodytext",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_bodytext_tsx",
+      "target": "bodytext_bodytext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/SurfaceCard.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_surfacecard_tsx",
+      "_tgt": "surfacecard_surfacecard",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_surfacecard_tsx",
+      "target": "surfacecard_surfacecard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/BottomPlayerBar.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_bottomplayerbar_tsx",
+      "_tgt": "bottomplayerbar_bottomplayerbar",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_bottomplayerbar_tsx",
+      "target": "bottomplayerbar_bottomplayerbar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/PrimaryButton.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_primarybutton_tsx",
+      "_tgt": "primarybutton_primarybutton",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_primarybutton_tsx",
+      "target": "primarybutton_primarybutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/Heading.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_heading_tsx",
+      "_tgt": "heading_heading",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_heading_tsx",
+      "target": "heading_heading",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/Chip.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_chip_tsx",
+      "_tgt": "chip_chip",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_chip_tsx",
+      "target": "chip_chip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/icon-symbol.ios.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_icon_symbol_ios_tsx",
+      "_tgt": "icon_symbol_ios_iconsymbol",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_icon_symbol_ios_tsx",
+      "target": "icon_symbol_ios_iconsymbol",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/icon-symbol.tsx",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_icon_symbol_tsx",
+      "_tgt": "icon_symbol_iconsymbol",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_icon_symbol_tsx",
+      "target": "icon_symbol_iconsymbol",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/Screen.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_screen_tsx",
+      "_tgt": "screen_screen",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_screen_tsx",
+      "target": "screen_screen",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/components/ui/Button.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_button_tsx",
+      "_tgt": "button_button",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_components_ui_button_tsx",
+      "target": "button_button",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/hooks/use-color-scheme.web.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_hooks_use_color_scheme_web_ts",
+      "_tgt": "use_color_scheme_web_usecolorscheme",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_hooks_use_color_scheme_web_ts",
+      "target": "use_color_scheme_web_usecolorscheme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/hooks/use-theme-color.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_hooks_use_theme_color_ts",
+      "_tgt": "use_theme_color_usethemecolor",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_hooks_use_theme_color_ts",
+      "target": "use_theme_color_usethemecolor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/hooks/useChapterAudio.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_hooks_usechapteraudio_ts",
+      "_tgt": "usechapteraudio_waitforwebaudioready",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_hooks_usechapteraudio_ts",
+      "target": "usechapteraudio_waitforwebaudioready",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/hooks/useChapterAudio.ts",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_hooks_usechapteraudio_ts",
+      "_tgt": "usechapteraudio_usechapteraudio",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_hooks_usechapteraudio_ts",
+      "target": "usechapteraudio_usechapteraudio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/lib/storage.ts",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_lib_storage_ts",
+      "_tgt": "storage_getnativestorage",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_lib_storage_ts",
+      "target": "storage_getnativestorage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/lib/storage.ts",
+      "source_location": "L42",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_lib_storage_ts",
+      "_tgt": "storage_getplatformstorage",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_lib_storage_ts",
+      "target": "storage_getplatformstorage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/lib/storage.ts",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_src": "storage_getplatformstorage",
+      "_tgt": "storage_getnativestorage",
+      "source": "storage_getnativestorage",
+      "target": "storage_getplatformstorage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/store/readerSlice.ts",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_store_readerslice_ts",
+      "_tgt": "readerslice_getprogress",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_store_readerslice_ts",
+      "target": "readerslice_getprogress",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/store/readerSlice.ts",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_src": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_store_readerslice_ts",
+      "_tgt": "readerslice_selectprogress",
+      "source": "users_olegkhukhashvili_documents_neurofocus_mobile_app_src_store_readerslice_ts",
+      "target": "readerslice_selectprogress",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/olegkhukhashvili/Documents/NeuroFocus/mobile_app/src/store/readerSlice.ts",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_src": "readerslice_selectprogress",
+      "_tgt": "readerslice_getprogress",
+      "source": "readerslice_getprogress",
+      "target": "readerslice_selectprogress",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "README.md",
+      "source_location": null,
+      "weight": 0.8,
+      "_src": "readme_expo_app",
+      "_tgt": "claude_expo_react_native",
+      "source": "readme_expo_app",
+      "target": "claude_expo_react_native"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "line 3",
+      "weight": 1.0,
+      "_src": "claude_neurofocus_rules",
+      "_tgt": "claude_expo_react_native",
+      "source": "claude_neurofocus_rules",
+      "target": "claude_expo_react_native"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "line 6",
+      "weight": 1.0,
+      "_src": "claude_neurofocus_rules",
+      "_tgt": "claude_nativewind",
+      "source": "claude_neurofocus_rules",
+      "target": "claude_nativewind"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "line 11",
+      "weight": 1.0,
+      "_src": "claude_neurofocus_rules",
+      "_tgt": "claude_zustand",
+      "source": "claude_neurofocus_rules",
+      "target": "claude_zustand"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "line 14",
+      "weight": 1.0,
+      "_src": "claude_neurofocus_rules",
+      "_tgt": "claude_supabase_env",
+      "source": "claude_neurofocus_rules",
+      "target": "claude_supabase_env"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "line 17",
+      "weight": 1.0,
+      "_src": "claude_neurofocus_rules",
+      "_tgt": "claude_parastoo_font",
+      "source": "claude_neurofocus_rules",
+      "target": "claude_parastoo_font"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "line 21",
+      "weight": 1.0,
+      "_src": "claude_neurofocus_rules",
+      "_tgt": "claude_graphify_integration",
+      "source": "claude_neurofocus_rules",
+      "target": "claude_graphify_integration"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "line 12",
+      "weight": 1.0,
+      "_src": "claude_neurofocus_rules",
+      "_tgt": "claude_sandbox_rule",
+      "source": "claude_neurofocus_rules",
+      "target": "claude_sandbox_rule"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "line 9",
+      "weight": 1.0,
+      "_src": "claude_neurofocus_rules",
+      "_tgt": "claude_typed_adapters",
+      "source": "claude_neurofocus_rules",
+      "target": "claude_typed_adapters"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md",
+      "source_location": "line 6",
+      "weight": 0.9,
+      "_src": "claude_nativewind",
+      "_tgt": "claude_expo_react_native",
+      "source": "claude_expo_react_native",
+      "target": "claude_nativewind"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "CLAUDE.md",
+      "source_location": "line 17-19",
+      "weight": 0.7,
+      "_src": "claude_parastoo_font",
+      "_tgt": "claude_expo_react_native",
+      "source": "claude_expo_react_native",
+      "target": "claude_parastoo_font"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.7,
+      "source_file": "CLAUDE.md",
+      "source_location": "line 9-11",
+      "weight": 0.6,
+      "_src": "claude_typed_adapters",
+      "_tgt": "claude_zustand",
+      "source": "claude_zustand",
+      "target": "claude_typed_adapters"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "content/README.md",
+      "source_location": null,
+      "weight": 0.9,
+      "_src": "content_supabase_backend",
+      "_tgt": "claude_supabase_env",
+      "source": "claude_supabase_env",
+      "target": "content_supabase_backend"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "content/README.md",
+      "source_location": "line 53",
+      "weight": 1.0,
+      "_src": "content_readme_workflow",
+      "_tgt": "content_import_script",
+      "source": "content_readme_workflow",
+      "target": "content_import_script"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "content/README.md",
+      "source_location": "line 7",
+      "weight": 1.0,
+      "_src": "content_readme_workflow",
+      "_tgt": "content_supabase_backend",
+      "source": "content_readme_workflow",
+      "target": "content_supabase_backend"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "content/README.md",
+      "source_location": "line 22",
+      "weight": 1.0,
+      "_src": "content_readme_workflow",
+      "_tgt": "content_markdown_format",
+      "source": "content_readme_workflow",
+      "target": "content_markdown_format"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "content/README.md",
+      "source_location": "line 68",
+      "weight": 1.0,
+      "_src": "content_readme_workflow",
+      "_tgt": "content_mood_intensity",
+      "source": "content_readme_workflow",
+      "target": "content_mood_intensity"
+    },
+    {
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "content/README.md",
+      "source_location": "line 53-60",
+      "weight": 1.0,
+      "_src": "content_import_script",
+      "_tgt": "content_supabase_backend",
+      "source": "content_import_script",
+      "target": "content_supabase_backend"
+    },
+    {
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": null,
+      "weight": 1.0,
+      "_src": "echoes_book",
+      "_tgt": "content_markdown_format",
+      "source": "content_markdown_format",
+      "target": "echoes_book"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": "line 6",
+      "weight": 1.0,
+      "_src": "echoes_book",
+      "_tgt": "echoes_ch1_listening_eye",
+      "source": "echoes_book",
+      "target": "echoes_ch1_listening_eye"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": "line 14",
+      "weight": 1.0,
+      "_src": "echoes_book",
+      "_tgt": "echoes_ch2_space_between",
+      "source": "echoes_book",
+      "target": "echoes_ch2_space_between"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": "line 23",
+      "weight": 1.0,
+      "_src": "echoes_book",
+      "_tgt": "echoes_ch3_returning_surface",
+      "source": "echoes_book",
+      "target": "echoes_ch3_returning_surface"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": "line 8-12",
+      "weight": 0.8,
+      "_src": "echoes_ch1_listening_eye",
+      "_tgt": "concept_focused_attention",
+      "source": "echoes_ch1_listening_eye",
+      "target": "concept_focused_attention"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": "line 17-21",
+      "weight": 0.8,
+      "_src": "echoes_ch2_space_between",
+      "_tgt": "concept_deep_reading",
+      "source": "echoes_ch2_space_between",
+      "target": "concept_deep_reading"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": "line 25-29",
+      "weight": 0.7,
+      "_src": "echoes_ch3_returning_surface",
+      "_tgt": "concept_focused_attention",
+      "source": "echoes_ch3_returning_surface",
+      "target": "concept_focused_attention"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "content/echoes-of-perception.md",
+      "source_location": null,
+      "weight": 0.8,
+      "_src": "concept_focused_attention",
+      "_tgt": "concept_deep_reading",
+      "source": "concept_focused_attention",
+      "target": "concept_deep_reading"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "assets/images/icon.png",
+      "source_location": null,
+      "weight": 0.9,
+      "_src": "icon_app",
+      "_tgt": "icon_favicon",
+      "source": "icon_app",
+      "target": "icon_favicon"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "assets/images/icon.png",
+      "source_location": null,
+      "weight": 0.9,
+      "_src": "icon_app",
+      "_tgt": "icon_android_foreground",
+      "source": "icon_app",
+      "target": "icon_android_foreground"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "assets/images/react-logo.png",
+      "source_location": null,
+      "weight": 0.9,
+      "_src": "icon_react_logo",
+      "_tgt": "icon_partial_react",
+      "source": "icon_react_logo",
+      "target": "icon_partial_react"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "assets/images/android-icon-foreground.png",
+      "source_location": null,
+      "weight": 0.9,
+      "_src": "icon_android_foreground",
+      "_tgt": "icon_android_monochrome",
+      "source": "icon_android_foreground",
+      "target": "icon_android_monochrome"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "content_pipeline",
+      "label": "Content Authoring and Import Pipeline",
+      "nodes": [
+        "content_markdown_format",
+        "content_import_script",
+        "content_supabase_backend",
+        "echoes_book",
+        "content_mood_intensity"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.95,
+      "source_file": "content/README.md"
+    },
+    {
+      "id": "app_branding_icons",
+      "label": "App Branding Icon Suite",
+      "nodes": [
+        "icon_app",
+        "icon_favicon",
+        "icon_android_foreground",
+        "icon_android_background",
+        "icon_android_monochrome",
+        "icon_splash"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "assets/images/icon.png"
+    },
+    {
+      "id": "architecture_decisions",
+      "label": "Architecture and Convention Decisions",
+      "nodes": [
+        "claude_expo_react_native",
+        "claude_nativewind",
+        "claude_zustand",
+        "claude_supabase_env",
+        "claude_parastoo_font",
+        "claude_typed_adapters"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "CLAUDE.md"
+    }
+  ]
+}

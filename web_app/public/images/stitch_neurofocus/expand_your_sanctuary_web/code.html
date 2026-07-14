@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NeuroFocus | Import Your Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;0,700;1,400&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#b1b3ad",
+                        "tertiary-dim": "#3e5947",
+                        "inverse-surface": "#0e0e0d",
+                        "on-primary": "#f2f9f9",
+                        "secondary-container": "#dfe3e3",
+                        "on-tertiary-fixed": "#34503e",
+                        "on-tertiary-container": "#46624f",
+                        "primary": "#596060",
+                        "secondary-fixed-dim": "#d1d5d5",
+                        "secondary-fixed": "#dfe3e3",
+                        "on-tertiary-fixed-variant": "#506d59",
+                        "surface-container-highest": "#e2e3dd",
+                        "primary-fixed-dim": "#cfd6d5",
+                        "error": "#9f403d",
+                        "background": "#fbf9f6",
+                        "error-dim": "#4e0309",
+                        "on-secondary-container": "#4e5353",
+                        "on-tertiary": "#e7ffec",
+                        "error-container": "#fe8983",
+                        "tertiary-container": "#dcfce3",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#dde4e3",
+                        "inverse-on-surface": "#9e9d9a",
+                        "surface-bright": "#fbf9f6",
+                        "tertiary": "#496553",
+                        "surface-container": "#eeeeea",
+                        "surface-tint": "#596060",
+                        "on-surface-variant": "#5d605b",
+                        "on-surface": "#30332f",
+                        "secondary-dim": "#4f5454",
+                        "tertiary-fixed": "#dcfce3",
+                        "surface": "#fbf9f6",
+                        "on-error-container": "#752121",
+                        "on-primary-fixed-variant": "#565d5d",
+                        "surface-container-high": "#e8e8e3",
+                        "primary-fixed": "#dde4e3",
+                        "on-primary-fixed": "#3a4141",
+                        "outline": "#797b77",
+                        "on-background": "#30332f",
+                        "surface-dim": "#d9dbd4",
+                        "on-error": "#fff7f6",
+                        "on-secondary-fixed": "#3b4040",
+                        "on-secondary-fixed-variant": "#575c5c",
+                        "surface-variant": "#e2e3dd",
+                        "primary-dim": "#4d5454",
+                        "on-secondary": "#f5faf9",
+                        "secondary": "#5b6060",
+                        "on-primary-container": "#4c5353",
+                        "surface-container-low": "#f5f3f0",
+                        "inverse-primary": "#f7fefd",
+                        "tertiary-fixed-dim": "#cdedd5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Newsreader"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #fbf9f6; color: #30332f; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .glass-nav { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .tonal-shift-no-borders { border: none !important; }
+        .editorial-shadow { shadow: 0 20px 50px rgba(48, 51, 47, 0.04); }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-tertiary-container selection:text-on-tertiary-container">
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-[#fbf9f6]/80 dark:bg-[#2C3333]/80 backdrop-blur-xl shadow-sm dark:shadow-none tonal-shift-no-borders">
+<div class="flex justify-between items-center px-12 py-6 max-w-[1600px] mx-auto">
+<div class="font-serif text-2xl font-bold text-[#596060] dark:text-[#fbf9f6]">NeuroFocus</div>
+<nav class="hidden md:flex items-center gap-10 font-serif italic text-lg tracking-tight text-[#596060] dark:text-[#d9dbd4]">
+<a class="text-[#5d605b] dark:text-[#b1b3ad] hover:text-[#596060] hover:bg-[#f5f3f0] dark:hover:bg-[#383f3f] transition-all duration-500 ease-in-out px-2" href="#">Library</a>
+<a class="text-[#5d605b] dark:text-[#b1b3ad] hover:text-[#596060] hover:bg-[#f5f3f0] dark:hover:bg-[#383f3f] transition-all duration-500 ease-in-out px-2" href="#">Collections</a>
+<a class="text-[#596060] dark:text-[#fbf9f6] border-b-2 border-[#496553] pb-1 px-2" href="#">Imports</a>
+</nav>
+<div class="flex items-center gap-6">
+<div class="material-symbols-outlined text-2xl cursor-pointer hover:bg-[#f5f3f0] p-2 rounded-full transition-all" data-icon="account_circle">account_circle</div>
+</div>
+</div>
+</header>
+<main class="pt-40 pb-32 px-6 max-w-[1400px] mx-auto min-h-screen">
+<!-- Editorial Header -->
+<div class="mb-24 ml-[5%]">
+<h1 class="font-headline text-6xl md:text-7xl font-semibold tracking-tight text-primary leading-tight mb-6">
+                Expand your digital <br/><span class="italic font-normal">inner sanctuary.</span>
+</h1>
+<p class="font-body text-on-surface-variant text-lg max-w-xl leading-relaxed">
+                Add materials to your curation. Whether a fleeting thought or a long-form essay, NeuroFocus creates the space for deep engagement.
+            </p>
+</div>
+<!-- Asymmetric Bento Grid Flow -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<!-- Paste Text Section (Primary) -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-10 editorial-shadow border border-outline-variant/10 transition-all duration-500 hover:shadow-lg">
+<div class="flex items-center gap-3 mb-8">
+<span class="material-symbols-outlined text-tertiary" data-icon="edit_note">edit_note</span>
+<h2 class="font-headline text-2xl font-bold">Paste Text</h2>
+</div>
+<div class="space-y-6">
+<input class="w-full bg-surface-container-low border-b border-outline-variant/30 px-0 py-4 font-headline text-xl focus:outline-none focus:border-primary transition-colors bg-transparent placeholder:text-outline-variant" placeholder="Title of this curation..." type="text"/>
+<textarea class="w-full h-80 bg-surface-container-low border-b border-outline-variant/30 p-4 font-body text-lg leading-relaxed focus:outline-none focus:border-primary transition-colors resize-none placeholder:text-outline-variant/60 bg-transparent" placeholder="Let your thoughts flow here, or paste an existing excerpt..."></textarea>
+<div class="flex justify-end pt-4">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-md font-body font-semibold tracking-wide hover:opacity-90 transition-all duration-300 flex items-center gap-2">
+                            Add to Library
+                            <span class="material-symbols-outlined text-sm" data-icon="auto_awesome">auto_awesome</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Side Imports Column -->
+<div class="lg:col-span-4 flex flex-col gap-8">
+<!-- URL Import -->
+<div class="bg-surface-container-low rounded-xl p-8 transition-all duration-500 hover:bg-surface-container-high">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-tertiary" data-icon="link">link</span>
+<h3 class="font-headline text-xl font-bold">URL Import</h3>
+</div>
+<p class="font-body text-sm text-on-surface-variant mb-6 leading-relaxed">
+                        Transform articles or newsletters into focused reading experiences.
+                    </p>
+<div class="relative">
+<input class="w-full bg-surface-container-highest/50 border-b border-outline-variant/50 py-3 pr-10 text-sm focus:outline-none focus:border-primary transition-colors" placeholder="https://..." type="url"/>
+<span class="material-symbols-outlined absolute right-0 top-3 text-outline-variant text-lg cursor-pointer hover:text-primary transition-colors" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- File Upload -->
+<div class="bg-surface-container-low rounded-xl p-8 flex-1 transition-all duration-500 hover:bg-surface-container-high border-2 border-dashed border-outline-variant/20 flex flex-col items-center justify-center text-center">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="upload_file">upload_file</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">Upload File</h3>
+<p class="font-body text-sm text-on-surface-variant mb-6 leading-relaxed max-w-[200px]">
+                        PDF, EPUB, or Markdown files. Your library, unified.
+                    </p>
+<button class="text-primary font-body font-semibold text-sm border-b border-primary/30 pb-1 hover:border-primary transition-all">
+                        Browse your machine
+                    </button>
+</div>
+<!-- Decorative Curator Image -->
+<div class="relative overflow-hidden rounded-xl aspect-square group">
+<img alt="Curation atmosphere" class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-110" data-alt="Close-up of a vintage fountain pen resting on premium thick cream paper next to an open book in soft sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsbZz1s_3tbnJx_t5eSReSz8gUlM6AjhpTZE9D5o2xUrh87SHQfuLg4VU5UQO24VpYy5-IZu_U-T7nscCDxtiHKt8yRNrBTflfcb5lUIlD_YUovAHAozzO9D8bD5DqXx5y6WfjavlJXvx_SfczQLLFtbydZvVIrtqrE7FBD2drgjt5j0ne7zGAB33Yi7hcbEgVkAGxjUS-cMnHPpxEyeh4TcxCly5iwPYwMNYXooRGaZ4P9yIQNJrguTQjXyY7r1VpZbgza-JBYk0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent flex flex-col justify-end p-8">
+<span class="text-on-primary font-headline italic text-lg">Curator's Note</span>
+<p class="text-on-primary/80 font-body text-xs mt-1">Deep focus is the portal to true understanding.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary Guidance Section -->
+<section class="mt-32 border-t border-outline-variant/10 pt-20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+<div>
+<h4 class="font-headline text-lg font-bold mb-4">Pure Typography</h4>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                        Every import is stripped of noise and ads, leaving only the author's voice and your focus.
+                    </p>
+</div>
+<div>
+<h4 class="font-headline text-lg font-bold mb-4">Neural Analysis</h4>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                        We automatically generate key concept maps to help you navigate dense texts with ease.
+                    </p>
+</div>
+<div>
+<h4 class="font-headline text-lg font-bold mb-4">Permanent Archive</h4>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                        Your library is your legacy. Imports are stored in a high-fidelity format for lifelong access.
+                    </p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar Shell -->
+<nav class="fixed bottom-10 left-1/2 -translate-x-1/2 z-50 flex items-center gap-6 bg-[#fbf9f6]/90 dark:bg-[#2C3333]/90 backdrop-blur-2xl rounded-full px-8 py-3 shadow-[0_20px_50px_rgba(48,51,47,0.06)]">
+<a class="flex items-center gap-2 text-[#5d605b] dark:text-[#b1b3ad] px-5 py-2 hover:scale-105 transition-transform duration-500" href="#">
+<span class="material-symbols-outlined" data-icon="target">target</span>
+<span class="font-sans text-[11px] font-medium tracking-widest uppercase">Focus</span>
+</a>
+<a class="flex items-center gap-2 text-[#5d605b] dark:text-[#b1b3ad] px-5 py-2 hover:scale-105 transition-transform duration-500" href="#">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span>
+<span class="font-sans text-[11px] font-medium tracking-widest uppercase">Story</span>
+</a>
+<a class="flex items-center gap-2 text-[#496553] dark:text-[#fbf9f6] bg-[#e2e3dd] dark:bg-[#4d5454] rounded-full px-5 py-2 hover:scale-105 transition-transform duration-500" href="#">
+<span class="material-symbols-outlined" data-icon="waves">waves</span>
+<span class="font-sans text-[11px] font-medium tracking-widest uppercase">Deep</span>
+</a>
+<div class="h-6 w-[1px] bg-outline-variant/30 mx-2"></div>
+<button class="material-symbols-outlined text-[#496553] dark:text-[#7ba18a] hover:scale-110 transition-transform" data-icon="play_arrow">play_arrow</button>
+</nav>
+</body></html>

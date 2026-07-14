@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#e7ffec",
+                    "on-primary-container": "#4c5353",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#34503e",
+                    "background": "#fbf9f6",
+                    "on-secondary-fixed-variant": "#575c5c",
+                    "secondary-fixed": "#dfe3e3",
+                    "on-error": "#fff7f6",
+                    "on-primary-fixed": "#3a4141",
+                    "on-background": "#30332f",
+                    "on-secondary-fixed": "#3b4040",
+                    "tertiary-fixed-dim": "#cdedd5",
+                    "surface-container-low": "#f5f3f0",
+                    "tertiary-dim": "#3e5947",
+                    "surface-tint": "#596060",
+                    "primary-dim": "#4d5454",
+                    "outline-variant": "#b1b3ad",
+                    "surface-variant": "#e2e3dd",
+                    "on-surface": "#30332f",
+                    "primary-fixed-dim": "#cfd6d5",
+                    "inverse-surface": "#0e0e0d",
+                    "surface-bright": "#fbf9f6",
+                    "tertiary-container": "#dcfce3",
+                    "tertiary-fixed": "#dcfce3",
+                    "surface": "#fbf9f6",
+                    "on-primary-fixed-variant": "#565d5d",
+                    "inverse-primary": "#f7fefd",
+                    "primary-container": "#dde4e3",
+                    "on-tertiary-fixed-variant": "#506d59",
+                    "secondary": "#5b6060",
+                    "error-container": "#fe8983",
+                    "tertiary": "#496553",
+                    "error": "#9f403d",
+                    "on-error-container": "#752121",
+                    "surface-container-high": "#e8e8e3",
+                    "surface-dim": "#d9dbd4",
+                    "on-surface-variant": "#5d605b",
+                    "primary-fixed": "#dde4e3",
+                    "on-primary": "#f2f9f9",
+                    "on-secondary": "#f5faf9",
+                    "on-secondary-container": "#4e5353",
+                    "surface-container-highest": "#e2e3dd",
+                    "secondary-fixed-dim": "#d1d5d5",
+                    "error-dim": "#4e0309",
+                    "secondary-dim": "#4f5454",
+                    "primary": "#596060",
+                    "inverse-on-surface": "#9e9d9a",
+                    "secondary-container": "#dfe3e3",
+                    "outline": "#797b77",
+                    "surface-container": "#eeeeea",
+                    "on-tertiary-container": "#46624f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        @keyframes heartbeat {
+            0% { transform: scale(1); opacity: 0.3; }
+            50% { transform: scale(1.15); opacity: 0.1; }
+            100% { transform: scale(1); opacity: 0.3; }
+        }
+        .animate-heartbeat {
+            animation: heartbeat 3s ease-in-out infinite;
+        }
+        body {
+            background-color: #fbf9f6;
+            color: #30332f;
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-tertiary-container selection:text-on-tertiary-container overflow-hidden">
+<!-- Ambient Background Texture -->
+<div class="fixed inset-0 pointer-events-none z-0">
+<div class="absolute inset-0 bg-gradient-to-tr from-surface-container-low via-surface to-surface-bright opacity-60"></div>
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-primary/5 blur-[120px]"></div>
+<div class="absolute bottom-[-5%] right-[-5%] w-[30%] h-[30%] rounded-full bg-tertiary/5 blur-[100px]"></div>
+</div>
+<!-- Main Content Shell -->
+<main class="relative z-10 min-h-screen flex flex-col items-center justify-center px-6 md:px-12">
+<!-- Branding TopAppBar Style Fragment (Abstracted for Onboarding) -->
+<header class="absolute top-0 w-full pt-12 px-8 flex justify-center">
+<div class="font-headline italic text-2xl text-primary tracking-tight">
+                NeuroFocus
+            </div>
+</header>
+<!-- Onboarding Hero -->
+<div class="w-full max-w-3xl text-center space-y-16">
+<!-- Central Visual Anchor -->
+<div class="relative flex justify-center">
+<div class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden shadow-2xl ring-8 ring-surface-container-low bg-surface-container-highest">
+<img alt="Reading Focus" class="w-full h-full object-cover mix-blend-multiply opacity-80" data-alt="Minimalist overhead shot of an open vintage book with soft shadows on a warm linen background, morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6d4SEbKgigEP-qHeWbS9wUhOxuPwF3o45_xgIx0HsMtcdrzftDNngLt6KdFsfqmyxnaDKuh8ZN4ktH1As_h0fjCWsMWqvLQzYjqdYDu8rsaQxDzdos-k6WyjNyhOI5N2RK9s7h_GEKPpkPpIwnajb7b_hN8sRi5CebYNOkAEHs__iFOvWHfO_8tfOkVTk_87z1vSxEs8GEHT2ainWdZLS6Z1lDaHoVJYWN6PON292m6EvaYNuFL3D0tll_-MsAPS3FpykXHenZ2k"/>
+</div>
+<!-- Animated Pulse Effect behind Image -->
+<div class="absolute inset-0 -z-10 flex items-center justify-center">
+<div class="w-[120%] h-[120%] bg-primary/5 rounded-full animate-heartbeat"></div>
+</div>
+</div>
+<!-- Typography Content -->
+<div class="space-y-8">
+<h1 class="font-headline text-5xl md:text-7xl text-on-surface leading-tight font-light">
+                    Reading can be <span class="italic">deeper.</span>
+</h1>
+<div class="max-w-xl mx-auto space-y-6">
+<p class="text-on-surface-variant text-lg md:text-xl leading-relaxed font-medium">
+                        Soft sound helps maintain attention and enhances how you perceive text. Based on binaural sound principles.
+                    </p>
+<div class="flex items-center justify-center space-x-3 text-sm tracking-widest uppercase text-outline font-semibold">
+<span class="material-symbols-outlined text-base">headphones</span>
+<span>Best experienced with headphones</span>
+</div>
+</div>
+</div>
+<!-- Interaction Zone -->
+<div class="relative flex justify-center py-10">
+<!-- Soft Rhythmic Pulse for CTA -->
+<div class="absolute w-48 h-48 bg-primary/10 rounded-full animate-heartbeat -z-10"></div>
+<button class="group relative px-10 py-5 bg-primary text-on-primary rounded-full font-label tracking-widest text-sm transition-all duration-700 hover:bg-primary-dim hover:scale-105 active:scale-95 shadow-xl shadow-primary/20">
+<span class="relative z-10">[ Feel the focus ]</span>
+<div class="absolute inset-0 rounded-full bg-gradient-to-r from-primary to-primary-dim opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</button>
+</div>
+</div>
+<!-- Semantic Bottom Accents (Ghost Border Style) -->
+<footer class="absolute bottom-12 w-full text-center">
+<p class="text-[10px] uppercase tracking-[0.3em] text-outline opacity-50">
+                Curated Concentration • Est. 2024
+            </p>
+</footer>
+</main>
+<!-- Overlay "Vellum" Layer for Texture -->
+<div class="fixed inset-0 pointer-events-none z-50 opacity-[0.03] mix-blend-overlay bg-[url('https://www.transparenttextures.com/patterns/natural-paper.png')]"></div>
+</body></html>

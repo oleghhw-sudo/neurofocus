@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.DS_Store
+
+# local editor config
+.obsidian/
+
+# unused source video — kept on disk, out of git history (~69 MB)
+# the only referenced clip is Extend_duration__extended_202605122127.mp4 (Hero.tsx)
+web_app/public/images/assets/0424.mp4
+web_app/public/images/assets/0424(1).mov
+web_app/public/images/assets/Circular_flight_around_202604261409.mp4
+web_app/public/images/assets/Camera_static_clouds_202604261451.mp4

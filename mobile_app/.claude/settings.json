@@ -1,0 +1,14 @@
+{
+  "hooks": [
+    {
+      "events": ["PostEdit"],
+      "type": "command",
+      "command": "npx tsc --noEmit"
+    },
+    {
+      "events": ["PreToolUse"],
+      "type": "command",
+      "command": "graphify query \"$TOOL_INPUT\" --budget 2000 --graph graphify-out/graph.json 2>/dev/null || true"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NeuroFocus | Book Detail</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#b1b3ad",
+                    "tertiary-dim": "#3e5947",
+                    "inverse-surface": "#0e0e0d",
+                    "on-primary": "#f2f9f9",
+                    "secondary-container": "#dfe3e3",
+                    "on-tertiary-fixed": "#34503e",
+                    "on-tertiary-container": "#46624f",
+                    "primary": "#596060",
+                    "secondary-fixed-dim": "#d1d5d5",
+                    "secondary-fixed": "#dfe3e3",
+                    "on-tertiary-fixed-variant": "#506d59",
+                    "surface-container-highest": "#e2e3dd",
+                    "primary-fixed-dim": "#cfd6d5",
+                    "error": "#9f403d",
+                    "background": "#fbf9f6",
+                    "error-dim": "#4e0309",
+                    "on-secondary-container": "#4e5353",
+                    "on-tertiary": "#e7ffec",
+                    "error-container": "#fe8983",
+                    "tertiary-container": "#dcfce3",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#dde4e3",
+                    "inverse-on-surface": "#9e9d9a",
+                    "surface-bright": "#fbf9f6",
+                    "tertiary": "#496553",
+                    "surface-container": "#eeeeea",
+                    "surface-tint": "#596060",
+                    "on-surface-variant": "#5d605b",
+                    "on-surface": "#30332f",
+                    "secondary-dim": "#4f5454",
+                    "tertiary-fixed": "#dcfce3",
+                    "surface": "#fbf9f6",
+                    "on-error-container": "#752121",
+                    "on-primary-fixed-variant": "#565d5d",
+                    "surface-container-high": "#e8e8e3",
+                    "primary-fixed": "#dde4e3",
+                    "on-primary-fixed": "#3a4141",
+                    "outline": "#797b77",
+                    "on-background": "#30332f",
+                    "surface-dim": "#d9dbd4",
+                    "on-error": "#fff7f6",
+                    "on-secondary-fixed": "#3b4040",
+                    "on-secondary-fixed-variant": "#575c5c",
+                    "surface-variant": "#e2e3dd",
+                    "primary-dim": "#4d5454",
+                    "on-secondary": "#f5faf9",
+                    "secondary": "#5b6060",
+                    "on-primary-container": "#4c5353",
+                    "surface-container-low": "#f5f3f0",
+                    "inverse-primary": "#f7fefd",
+                    "tertiary-fixed-dim": "#cdedd5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"],
+                    "serif": ["Newsreader", "serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .font-serif { font-family: 'Newsreader', serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-shadow-sm { text-shadow: 0 1px 2px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-tertiary-container selection:text-on-tertiary-container">
+<!-- Top Navigation Bar (Shared Component) -->
+<nav class="fixed top-0 w-full z-50 bg-[#fbf9f6]/80 backdrop-blur-xl shadow-sm">
+<div class="flex justify-between items-center px-12 py-6 max-w-[1600px] mx-auto">
+<div class="font-serif text-2xl font-bold text-[#596060]">NeuroFocus</div>
+<div class="flex items-center gap-10">
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-serif italic text-lg tracking-tight text-[#5d605b] hover:text-[#596060] transition-all duration-500 ease-in-out" href="#">Library</a>
+<a class="font-serif italic text-lg tracking-tight text-[#596060] border-b-2 border-[#496553] pb-1" href="#">Collections</a>
+<a class="font-serif italic text-lg tracking-tight text-[#5d605b] hover:text-[#596060] transition-all duration-500 ease-in-out" href="#">Imports</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#596060] cursor-pointer hover:bg-[#f5f3f0] p-2 rounded-full transition-all">account_circle</span>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-40 px-6 max-w-[1440px] mx-auto">
+<!-- Editorial Header Section -->
+<div class="flex flex-col md:flex-row gap-16 items-start mb-24">
+<!-- Asymmetric Layout: Large Book Hero -->
+<div class="w-full md:w-5/12 relative">
+<div class="aspect-[3/4] rounded-lg overflow-hidden shadow-[0_30px_60px_-15px_rgba(48,51,47,0.15)] bg-surface-container-low transition-transform duration-700 hover:scale-[1.02]">
+<img class="w-full h-full object-cover" data-alt="Moody atmospheric photo of a thick hardcover book with cream pages resting on a dark rustic wooden table in soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3v8ccAXcqKOAY2rglHPRGF6EywUqhhsSV61Pq1mb86cZYbLPkL-60UXc1kPFJZWRdQHU7nkXYgshpXMyQ_nn0wIg4wvW48JpbwIbqvFnbAoj6HKEnKH_3CU_Vzclq9izJWiTwvd-TfD9F1KT8KQgy2Vao-UEUFnvuMg1ghyELoley7qGO1qIUsZFfhrMYrP-jxSyvKjhBTqG7nCkAKZWqgCmrZeTuWeeOppyPd68EL8vZuzoZgr3H07J_EZTSadPr-Z3RN1tJJss"/>
+</div>
+<!-- Metadata floating on hero context -->
+<div class="absolute -bottom-6 -right-6 bg-surface-container-lowest p-8 shadow-xl rounded-lg hidden md:block max-w-xs">
+<div class="space-y-4">
+<div>
+<p class="text-[10px] uppercase tracking-[0.2em] font-bold text-on-surface-variant mb-1">Last Read</p>
+<p class="font-serif italic text-lg text-primary">Yesterday at 11:45 PM</p>
+</div>
+<div class="pt-4 border-t border-surface-container">
+<p class="text-[10px] uppercase tracking-[0.2em] font-bold text-on-surface-variant mb-1">Total Duration</p>
+<p class="font-serif italic text-lg text-primary">12 Hours 42 Minutes</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Content Details -->
+<div class="w-full md:w-7/12 mt-8 md:mt-0 flex flex-col justify-center">
+<div class="max-w-2xl">
+<p class="text-tertiary font-medium tracking-[0.3em] uppercase text-xs mb-4">Science &amp; Philosophy</p>
+<h1 class="font-serif text-6xl md:text-7xl font-bold text-primary mb-8 leading-[1.1] tracking-tight">The Architecture of Silence</h1>
+<div class="flex items-center gap-4 mb-12">
+<div class="h-[1px] w-12 bg-outline-variant/30"></div>
+<p class="font-serif italic text-xl text-on-surface-variant">by Julian V. Sterling</p>
+</div>
+<div class="space-y-6 text-on-surface-variant text-lg leading-relaxed mb-12">
+<p class="first-letter:text-5xl first-letter:font-serif first-letter:float-left first-letter:mr-3 first-letter:text-primary">In an age of perpetual noise, Sterling explores the cognitive necessity of quiet spaces. This work serves as both a scientific inquiry and a poetic manifesto for the modern mind seeking refuge.</p>
+<p>Exploring the neurological impact of sensory deprivation, Sterling argues that silence is not the absence of sound, but the presence of focus.</p>
+</div>
+<!-- Soft Tonal CTA Container -->
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col md:flex-row items-center justify-between gap-6">
+<div>
+<p class="text-sm font-medium text-on-surface-variant mb-1">Pick up where you left off</p>
+<p class="font-serif italic text-xl text-primary">Chapter 04: The Labyrinth of Echoes</p>
+</div>
+<button class="bg-primary hover:bg-primary-dim text-on-primary px-10 py-5 rounded-md font-medium text-sm tracking-widest uppercase transition-all duration-500 shadow-md flex items-center gap-3 group">
+                            Continue Reading
+                            <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Chapter List Preview & Bento Stats -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 mt-20">
+<!-- Chapter List -->
+<div class="md:col-span-8">
+<h3 class="font-serif text-3xl font-bold text-primary mb-12">Chapter Manuscripts</h3>
+<div class="space-y-0">
+<!-- Chapter Item -->
+<div class="group py-8 border-b border-surface-container flex items-center justify-between hover:bg-surface-container-low px-4 -mx-4 transition-colors cursor-pointer">
+<div class="flex items-center gap-8">
+<span class="font-serif italic text-2xl text-outline-variant group-hover:text-tertiary transition-colors">01</span>
+<div>
+<h4 class="font-serif text-xl font-semibold text-on-surface mb-1">Initial Descent into Quiet</h4>
+<p class="text-sm text-on-surface-variant">An introduction to neuro-auditory processing.</p>
+</div>
+</div>
+<div class="flex items-center gap-12">
+<div class="text-right hidden sm:block">
+<p class="text-[10px] uppercase tracking-widest text-outline-variant font-bold">Duration</p>
+<p class="text-sm font-medium text-on-surface">24 min</p>
+</div>
+<span class="material-symbols-outlined text-tertiary opacity-0 group-hover:opacity-100 transition-opacity" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<!-- Chapter Item -->
+<div class="group py-8 border-b border-surface-container flex items-center justify-between hover:bg-surface-container-low px-4 -mx-4 transition-colors cursor-pointer">
+<div class="flex items-center gap-8">
+<span class="font-serif italic text-2xl text-outline-variant group-hover:text-tertiary transition-colors">02</span>
+<div>
+<h4 class="font-serif text-xl font-semibold text-on-surface mb-1">The Biology of Stillness</h4>
+<p class="text-sm text-on-surface-variant">Cellular responses to ambient noise reduction.</p>
+</div>
+</div>
+<div class="flex items-center gap-12">
+<div class="text-right hidden sm:block">
+<p class="text-[10px] uppercase tracking-widest text-outline-variant font-bold">Duration</p>
+<p class="text-sm font-medium text-on-surface">42 min</p>
+</div>
+<span class="material-symbols-outlined text-tertiary opacity-0 group-hover:opacity-100 transition-opacity" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<!-- Chapter Item Active -->
+<div class="group py-8 border-b border-surface-container flex items-center justify-between bg-surface-container-high/40 px-4 -mx-4 transition-colors cursor-pointer">
+<div class="flex items-center gap-8">
+<span class="font-serif italic text-2xl text-tertiary">03</span>
+<div>
+<h4 class="font-serif text-xl font-semibold text-primary mb-1">Synchronizing the Waves</h4>
+<p class="text-sm text-on-surface-variant italic">Currently in progress • 65% complete</p>
+</div>
+</div>
+<div class="flex items-center gap-12">
+<div class="text-right hidden sm:block">
+<p class="text-[10px] uppercase tracking-widest text-tertiary font-bold">Remaining</p>
+<p class="text-sm font-medium text-primary">18 min</p>
+</div>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+</div>
+<!-- Chapter Item -->
+<div class="group py-8 border-b border-surface-container flex items-center justify-between hover:bg-surface-container-low px-4 -mx-4 transition-colors cursor-pointer">
+<div class="flex items-center gap-8">
+<span class="font-serif italic text-2xl text-outline-variant group-hover:text-tertiary transition-colors">04</span>
+<div>
+<h4 class="font-serif text-xl font-semibold text-on-surface mb-1">The Labyrinth of Echoes</h4>
+<p class="text-sm text-on-surface-variant">How the brain creates sound in the absence of input.</p>
+</div>
+</div>
+<div class="flex items-center gap-12">
+<div class="text-right hidden sm:block">
+<p class="text-[10px] uppercase tracking-widest text-outline-variant font-bold">Duration</p>
+<p class="text-sm font-medium text-on-surface">31 min</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant opacity-30 group-hover:opacity-100 transition-opacity">lock</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Sidebar -->
+<div class="md:col-span-4 space-y-8">
+<div class="bg-primary text-on-primary p-10 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-3xl mb-6">analytics</span>
+<h5 class="font-serif text-2xl font-bold mb-4">Focus Depth</h5>
+<p class="text-sm opacity-80 leading-relaxed mb-8">During your last session, you achieved a peak attention score of 88% while reading this chapter.</p>
+<div class="h-2 w-full bg-on-primary/10 rounded-full overflow-hidden">
+<div class="h-full bg-on-primary w-[88%]"></div>
+</div>
+</div>
+<div class="bg-surface-container-low p-10 rounded-lg border border-outline-variant/10">
+<h5 class="font-serif text-2xl font-bold text-primary mb-6">Reader Context</h5>
+<div class="space-y-6">
+<div class="flex justify-between items-end border-b border-surface-container pb-4">
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Vocabulary Level</span>
+<span class="font-serif italic text-lg text-primary">Advanced</span>
+</div>
+<div class="flex justify-between items-end border-b border-surface-container pb-4">
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Annotated Notes</span>
+<span class="font-serif italic text-lg text-primary">12 Items</span>
+</div>
+<div class="flex justify-between items-end">
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Global Popularity</span>
+<span class="font-serif italic text-lg text-primary">Top 5%</span>
+</div>
+</div>
+</div>
+<div class="relative rounded-lg overflow-hidden group">
+<img class="w-full aspect-square object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="Abstract macro shot of ink swirling in water creating elegant smoke-like formations in shades of grey and deep green" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdGR_sh8VTUNxNbXbQ69SbKSPGtPbJIMDuHl1XlUoAQGvx-hKQb7UNTsbLo9ewJ-XVA550wiU_5Q7YDtjfWogLdTKUROQC_QW8AeJ8Vf97MvfYQenNha1oYuFL2gva-EILZlVaaBMWCyJh0aqy2pFbMUBXCm4ssQTruWrCJr_XztCDigUSLo4ya6dQ-LczTY7XY345tWsy2yhfZlfacCfIrSkbmjok3ZC0LPZiziH4R_NJMGFIciF0BYANFMyhQx1pap5uu_fMdOE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent p-8 flex flex-col justify-end">
+<p class="text-[10px] uppercase tracking-widest font-bold text-on-primary/60 mb-2">Curated Pairing</p>
+<h6 class="font-serif text-xl font-bold text-on-primary">The Sound of Solitude</h6>
+<p class="text-sm text-on-primary/80 italic mt-2">Listen to the suggested soundscape for this book.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Shared Component) -->
+<nav class="fixed bottom-10 left-1/2 -translate-x-1/2 z-50 flex items-center gap-6 bg-[#fbf9f6]/90 backdrop-blur-2xl rounded-full px-8 py-3 shadow-[0_20px_50px_rgba(48,51,47,0.06)] min-w-[400px]">
+<div class="flex items-center gap-2 text-[#5d605b] px-5 py-2 hover:scale-105 transition-transform duration-500 cursor-pointer">
+<span class="material-symbols-outlined">target</span>
+<span class="font-sans text-[11px] font-medium tracking-widest uppercase">Focus</span>
+</div>
+<!-- Story is active because this is a Book Detail page -->
+<div class="flex items-center gap-2 text-[#496553] bg-[#e2e3dd] rounded-full px-5 py-2 scale-95 duration-300 cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="font-sans text-[11px] font-medium tracking-widest uppercase">Story</span>
+</div>
+<div class="flex items-center gap-2 text-[#5d605b] px-5 py-2 hover:scale-105 transition-transform duration-500 cursor-pointer">
+<span class="material-symbols-outlined">waves</span>
+<span class="font-sans text-[11px] font-medium tracking-widest uppercase">Deep</span>
+</div>
+<div class="ml-auto pl-4 border-l border-surface-container">
+<span class="material-symbols-outlined text-[#496553] cursor-pointer hover:scale-110 transition-transform">play_arrow</span>
+</div>
+</nav>
+</body></html>
