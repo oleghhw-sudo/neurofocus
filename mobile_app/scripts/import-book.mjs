@@ -116,22 +116,39 @@ function parseBookMarkdown(content, filePath) {
     }
 
     const VALID_MOODS = ['calm', 'focused', 'reflective', 'deep']
+    const VALID_PACING = ['slow', 'moderate', 'fast']
 
     let audioUrl = null
+    let audioReducedUrl = null
     let mood = 'calm'
     let intensity = 1
+    let pacing = null
     let li = 1
 
-    // Scan directive lines (audio / mood / intensity) until a blank or body line.
-    // Order does not matter. Stops at the first blank or unrecognised line.
+    // Scan directive lines (audio / audio-reduced / mood / intensity / pacing) until a
+    // blank or body line. Order does not matter. Stops at the first blank or
+    // unrecognised line.
     while (li < lines.length) {
       const l = lines[li].trim()
       if (l === '') break // blank line ends the directive block
 
-      if (l.startsWith('audio:')) {
+      if (l.startsWith('audio-reduced:')) {
+        const val = l.slice('audio-reduced:'.length).trim()
+        if (!val) errors.push(`Chapter "${title}": audio-reduced directive is empty`)
+        else audioReducedUrl = val
+        li++
+      } else if (l.startsWith('audio:')) {
         const val = l.slice('audio:'.length).trim()
         if (!val) errors.push(`Chapter "${title}": audio directive is empty`)
         else audioUrl = val
+        li++
+      } else if (l.startsWith('pacing:')) {
+        const val = l.slice('pacing:'.length).trim().toLowerCase()
+        if (!VALID_PACING.includes(val)) {
+          errors.push(`Chapter "${title}": pacing must be one of: ${VALID_PACING.join(', ')} — got "${val}"`)
+        } else {
+          pacing = val
+        }
         li++
       } else if (l.startsWith('mood:')) {
         const val = l.slice('mood:'.length).trim().toLowerCase()
@@ -166,13 +183,19 @@ function parseBookMarkdown(content, filePath) {
       continue
     }
 
-    // Parse per-paragraph annotations. A block may start with a {mood:X, intensity:Y}
-    // annotation line. When present it overrides the chapter-level defaults for that
-    // paragraph only. Chapter defaults apply to unannotated paragraphs.
+    // Parse per-paragraph annotations. A block may start with a
+    // {mood:X, intensity:Y, pacing:Z, transition} annotation line. When present it
+    // overrides the chapter-level defaults for that paragraph only. Chapter defaults
+    // apply to unannotated paragraphs.
+    //
+    // pacing drives the scene crossfade duration; transition marks an explicit scene
+    // boundary that bypasses the stability threshold in useStableSoundState.
     const paragraphObjects = rawBlocks.map((block, pIndex) => {
       const annMatch = block.match(/^\{([^}]+)\}\n([\s\S]*)/)
       let pMood = mood
       let pIntensity = intensity
+      let pPacing = pacing
+      let pIsTransition = false
       let text = block
 
       if (annMatch) {
@@ -198,9 +221,24 @@ function parseBookMarkdown(content, filePath) {
             errors.push(`Chapter "${title}", paragraph ${pIndex + 1}: intensity must be 1, 2, or 3 — got "${intMatch[1]}"`)
           }
         }
+
+        const pacingMatch = annStr.match(/pacing\s*:\s*(\w+)/)
+        if (pacingMatch) {
+          const val = pacingMatch[1].toLowerCase()
+          if (VALID_PACING.includes(val)) {
+            pPacing = val
+          } else {
+            errors.push(`Chapter "${title}", paragraph ${pIndex + 1}: pacing must be one of: ${VALID_PACING.join(', ')} — got "${val}"`)
+          }
+        }
+
+        // `transition` is a bare flag — its presence marks a scene boundary.
+        if (/(^|,)\s*transition\s*(,|$)/.test(annStr)) {
+          pIsTransition = true
+        }
       }
 
-      return { text, mood: pMood, intensity: pIntensity }
+      return { text, mood: pMood, intensity: pIntensity, pacing: pPacing, is_transition: pIsTransition }
     })
 
     const chapterId = `${frontmatter.id}-ch-${i + 1}`
@@ -210,15 +248,19 @@ function parseBookMarkdown(content, filePath) {
       book_id: frontmatter.id,
       title,
       audio_url: audioUrl,
+      audio_reduced_url: audioReducedUrl,
       mood,
       intensity,
+      pacing,
       sort_order: i,
-      paragraphs: paragraphObjects.map(({ text, mood: pMood, intensity: pIntensity }, pIndex) => ({
+      paragraphs: paragraphObjects.map((p, pIndex) => ({
         id: `${chapterId}-p-${pIndex + 1}`,
         chapter_id: chapterId,
-        text,
-        mood: pMood,
-        intensity: pIntensity,
+        text: p.text,
+        mood: p.mood,
+        intensity: p.intensity,
+        pacing: p.pacing,
+        is_transition: p.is_transition,
         sort_order: pIndex,
       })),
     })
@@ -234,14 +276,20 @@ function parseBookMarkdown(content, filePath) {
 }
 
 // ── Audio engine constants (mirrors src/lib/mood.ts) ─────────────
+//
+// Stable-Volume Principle: volume does not encode semantics. Every mood plays at the
+// same level, every intensity multiplier is 1.0. Scene difference comes from texture
+// and timbre, not loudness. Keep these in sync with MOOD_PRESETS / INTENSITY_VOLUME_CURVES
+// in src/lib/mood.ts — a divergence here makes the dry-run report volumes the app
+// never plays.
 
-const MOOD_BASE_VOLUME = { calm: 0.35, focused: 0.5, reflective: 0.4, deep: 0.6 }
+const MOOD_BASE_VOLUME = { calm: 0.4, focused: 0.4, reflective: 0.4, deep: 0.4 }
 
 const INTENSITY_VOLUME_CURVES = {
-  calm:       { 1: 0.95, 2: 1.0, 3: 1.05 },
-  focused:    { 1: 0.88, 2: 1.0, 3: 1.12 },
-  reflective: { 1: 1.05, 2: 1.0, 3: 0.92 },
-  deep:       { 1: 0.78, 2: 1.0, 3: 1.22 },
+  calm:       { 1: 1.0, 2: 1.0, 3: 1.0 },
+  focused:    { 1: 1.0, 2: 1.0, 3: 1.0 },
+  reflective: { 1: 1.0, 2: 1.0, 3: 1.0 },
+  deep:       { 1: 1.0, 2: 1.0, 3: 1.0 },
 }
 
 function getEffectiveVolume(mood, intensity) {
@@ -287,20 +335,41 @@ function printDryRun(book, chapters) {
     const audioTag = ch.audio_url ? ' [audio]' : ''
     console.log(`  ${ch.sort_order + 1}. "${ch.title}" — ${ch.paragraphs.length} paragraphs${audioTag}`)
     console.log(`     id: ${ch.id}`)
-    console.log(`     chapter default: mood=${ch.mood}  intensity=${ch.intensity}`)
+    const pacingDefault = ch.pacing ? `  pacing=${ch.pacing}` : ''
+    console.log(`     chapter default: mood=${ch.mood}  intensity=${ch.intensity}${pacingDefault}`)
     if (ch.audio_url) {
       console.log(`     audio: ${ch.audio_url}`)
+    }
+    if (ch.audio_reduced_url) {
+      console.log(`     audio-reduced: ${ch.audio_reduced_url}`)
     }
 
     // Per-paragraph overrides
     const overrides = ch.paragraphs.filter(
-      (p) => p.mood !== ch.mood || p.intensity !== ch.intensity,
+      (p) =>
+        p.mood !== ch.mood ||
+        p.intensity !== ch.intensity ||
+        p.pacing !== (ch.pacing ?? null) ||
+        p.is_transition,
     )
     if (overrides.length > 0) {
       console.log(`     paragraph overrides: ${overrides.length} of ${ch.paragraphs.length}`)
       for (const p of overrides) {
-        console.log(`       p${p.sort_order + 1}: mood=${p.mood}  intensity=${p.intensity}`)
+        const parts = [`mood=${p.mood}`, `intensity=${p.intensity}`]
+        if (p.pacing) parts.push(`pacing=${p.pacing}`)
+        if (p.is_transition) parts.push('transition')
+        console.log(`       p${p.sort_order + 1}: ${parts.join('  ')}`)
       }
+    }
+
+    // Scene signal coverage — the paragraph-level engine is only as good as its input.
+    const annotated = ch.paragraphs.filter((p) => p.pacing).length
+    const transitions = ch.paragraphs.filter((p) => p.is_transition).length
+    console.log(
+      `     scene signal: pacing on ${annotated}/${ch.paragraphs.length} paragraphs, ${transitions} transition${transitions === 1 ? '' : 's'}`,
+    )
+    if (annotated === 0) {
+      console.log(`     ⚠ no pacing anywhere — every crossfade falls back to 3000ms`)
     }
 
     // Derived effective values (what the app will actually hear)

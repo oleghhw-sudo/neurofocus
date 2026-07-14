@@ -60,11 +60,15 @@ Each chapter heading (`## Chapter: Title`) can be followed by any combination of
 
 | Directive | Values | Default | Effect |
 |-----------|--------|---------|--------|
-| `audio: <url>` | any URL | none | Attaches an ambient audio track to this chapter |
-| `mood: <mood>` | `calm` `focused` `reflective` `deep` | `calm` | Sets the default mood for all paragraphs in this chapter |
-| `intensity: <n>` | `1` `2` `3` | `1` | Sets the default intensity for all paragraphs in this chapter |
+| `audio: <url>` | any URL | none | Attaches the chapter's narration/ambient track |
+| `audio-reduced: <url>` | any URL | none | Pre-filtered variant played when Reduce Load is on |
+| `mood: <mood>` | `calm` `focused` `reflective` `deep` | `calm` | Default mood for all paragraphs in this chapter |
+| `intensity: <n>` | `1` `2` `3` | `1` | Default intensity for all paragraphs in this chapter |
+| `pacing: <p>` | `slow` `moderate` `fast` | none | Default rhythm for all paragraphs — drives crossfade duration |
 
 A blank line after the directives begins the chapter body. Paragraphs are separated by blank lines.
+
+If `audio-reduced` is absent, Reduce Load falls back to a playback-rate proxy (0.82×) on the main track.
 
 ---
 
@@ -73,30 +77,54 @@ A blank line after the directives begins the chapter body. Paragraphs are separa
 A paragraph can override the chapter defaults with an annotation on its own line immediately before the paragraph text (no blank line between annotation and text):
 
 ```
-{mood: deep, intensity: 3}
+{mood: deep, intensity: 3, pacing: slow}
 The paragraph text begins here. The annotation line is stripped before import.
 ```
 
-**Annotation syntax:**
-- `{mood: X}` — override mood only; intensity inherits from chapter
-- `{intensity: Y}` — override intensity only; mood inherits from chapter
-- `{mood: X, intensity: Y}` — override both (comma is optional)
+**Annotation syntax** — every field is independent; anything you omit inherits the chapter default:
+- `{mood: X}` — mood only
+- `{intensity: Y}` — intensity only
+- `{pacing: Z}` — pacing only
+- `{transition}` — bare flag, marks an explicit scene boundary
+- `{mood: X, intensity: Y, pacing: Z, transition}` — any combination (commas optional)
 
-Per-paragraph annotations shape the **derived chapter mood**. The reader computes the chapter's effective mood by taking the dominant mood across all its paragraphs. Annotating a minority of paragraphs with a different mood won't change the chapter mood — but annotating most of them will. This is how paragraph-level tagging drives audio behavior indirectly.
+### Why `pacing` and `transition` matter
+
+These two fields are what make the audio react **paragraph by paragraph** rather than chapter by chapter. Without them the scene engine still runs, but flat.
+
+**`pacing`** sets how long the crossfade takes when the scene changes here:
+
+| pacing | crossfade | use for |
+|---|---|---|
+| `slow` | 6000 ms | contemplative passages — the field drifts, never cuts |
+| `moderate` | 3000 ms | ordinary narrative rhythm (also the fallback when unset) |
+| `fast` | 1200 ms | propulsive or urgent text — the field snaps |
+
+**`transition`** marks a deliberate scene boundary. Normally a mood change must hold for **two consecutive paragraphs** before the audio commits — this filters out one-off anomalies. A paragraph marked `{transition}` bypasses that threshold and switches immediately.
+
+Use it where the text itself turns: a scene break, a shift in vantage, the sentence where the argument reverses. Do not use it for every mood change, or the stabiliser stops doing its job.
+
+### How paragraph annotations reach the audio
+
+Two separate paths, and they behave differently:
+
+1. **Scene audio** (the ambient layer) reads paragraph data **live** as you scroll. `mood`, `intensity`, `pacing`, `transition` on *this* paragraph shape what you hear *right now*.
+2. **Chapter audio** (the narration track) uses the **derived chapter profile** — the dominant mood across all paragraphs and the rounded average intensity. Annotating a minority of paragraphs will not move it; annotating most of them will.
+
+This is why the dry-run prints both the per-paragraph overrides and the derived effective profile.
 
 ---
 
 ## Mood guide
 
-| Mood | Audio character | Volume curve | Use for |
-|------|----------------|-------------|---------|
-| `calm` | Quiet, peripheral | Nearly flat (±5%) | Introductory material, gentle pacing |
-| `focused` | Firm, analytical floor | Tracks density (+12% at 3) | Dense or technical content |
-| `reflective` | Receding — *quieter at higher intensity* | **Inverted** (−8% at 3) | Contemplative or introspective passages |
-| `deep` | Wide, meditative | Amplified (+22% at 3) | Immersive or peak-depth material |
+| Mood | Sonic character | Use for |
+|------|----------------|---------|
+| `calm` | Minimal spectral activity, slow modulation | Introductory material, gentle pacing |
+| `focused` | Stable masking layer, supports sustained attention | Dense or technical content |
+| `reflective` | Receding background, leaves room to think | Contemplative or introspective passages |
+| `deep` | Broad spectral texture, meditative density | Immersive or peak-depth material |
 
-> **Reflective is intentionally inverted**: intensity 3 produces *quieter* audio than intensity 1,
-> leaving more mental space for the reader to think.
+Each mood maps to its own looping scene asset. Changing mood crossfades between assets — that is the audible event.
 
 ---
 
@@ -105,26 +133,18 @@ Per-paragraph annotations shape the **derived chapter mood**. The reader compute
 | Intensity | Meaning |
 |-----------|---------|
 | `1` | Light — introductory or transitional |
-| `2` | Moderate — average density (the 1.0 baseline for all mood curves) |
+| `2` | Moderate — average density |
 | `3` | Dense — complex or climactic content |
 
 ---
 
-## Effective volume table
+## Volume: the Stable-Volume Principle
 
-The actual playback volume produced by each mood + intensity combination:
+**Volume does not encode meaning.** Every mood plays at the same level (`0.4`), and every intensity multiplier is `1.0`. Turning up the volume is not how the system says "this passage is intense."
 
-| | intensity 1 | intensity 2 | intensity 3 |
-|--|--|--|--|
-| **calm** | 0.33 | 0.35 | 0.37 |
-| **focused** | 0.44 | 0.50 | 0.56 |
-| **reflective** | 0.42 | 0.40 | 0.37 |
-| **deep** | 0.47 | 0.60 | 0.73 |
+Scene difference is meant to come from **texture, timbre and spectral density** — not loudness. The structure for per-intensity variation exists in the code (`INTENSITY_VOLUME_CURVES` in `src/lib/mood.ts`), but every value is deliberately `1.0` until real clinical audio assets exist.
 
-Key contrasts to design for:
-- **calm/1 → deep/3**: 0.33 → 0.73, a 2.2× increase — maximum contrast for a build toward climax
-- **focused/2 → focused/3**: 0.50 → 0.56 — subtle density signal
-- **reflective/1 → reflective/3**: 0.42 → 0.37 — the inversion: denser text quiets the field
+Practical consequence for you as an author: **`intensity` currently changes nothing audible.** Annotate it honestly anyway — it is recorded, it feeds the derived chapter profile, and it becomes load-bearing the moment the multi-layer mixer lands. What *is* audible today is `mood` (which asset plays), `pacing` (how long the crossfade takes) and `transition` (whether the switch is immediate).
 
 ---
 
