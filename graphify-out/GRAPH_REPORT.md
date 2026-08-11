@@ -1,11 +1,11 @@
-# Graph Report - .  (2026-07-14)
+# Graph Report - .  (2026-07-15)
 
 ## Corpus Check
-- 68 files · ~1,091,357 words
+- 68 files · ~1,091,632 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 153 nodes · 98 edges · 67 communities detected
+- 154 nodes · 99 edges · 67 communities detected
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
@@ -125,11 +125,11 @@ Nodes (3): deriveSceneKey(), deriveTransitionMs(), resolveScene()
 
 ### Community 7 - "Community 7"
 Cohesion: 0.67
-Nodes (1): RootLayout()
+Nodes (2): getProgress(), selectProgress()
 
 ### Community 8 - "Community 8"
 Cohesion: 0.67
-Nodes (0): 
+Nodes (1): RootLayout()
 
 ### Community 9 - "Community 9"
 Cohesion: 0.67
@@ -140,12 +140,12 @@ Cohesion: 0.67
 Nodes (0): 
 
 ### Community 11 - "Community 11"
-Cohesion: 1.0
-Nodes (2): formatAudioTime(), formatTime()
-
-### Community 12 - "Community 12"
 Cohesion: 0.67
 Nodes (0): 
+
+### Community 12 - "Community 12"
+Cohesion: 1.0
+Nodes (2): formatAudioTime(), formatTime()
 
 ### Community 13 - "Community 13"
 Cohesion: 0.67
@@ -156,12 +156,12 @@ Cohesion: 0.67
 Nodes (0): 
 
 ### Community 15 - "Community 15"
-Cohesion: 1.0
-Nodes (2): getNativeStorage(), getPlatformStorage()
+Cohesion: 0.67
+Nodes (0): 
 
 ### Community 16 - "Community 16"
 Cohesion: 1.0
-Nodes (2): getProgress(), selectProgress()
+Nodes (2): getNativeStorage(), getPlatformStorage()
 
 ### Community 17 - "Community 17"
 Cohesion: 1.0

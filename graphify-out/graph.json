@@ -25,7 +25,7 @@
       "source_file": "web_app/src/app/layout.tsx",
       "source_location": "L1",
       "id": "web_app_src_app_layout_tsx",
-      "community": 7
+      "community": 8
     },
     {
       "label": "RootLayout()",
@@ -33,7 +33,7 @@
       "source_file": "mobile_app/app/_layout.tsx",
       "source_location": "L5",
       "id": "layout_rootlayout",
-      "community": 7
+      "community": 8
     },
     {
       "label": "page.tsx",
@@ -289,7 +289,7 @@
       "source_file": "web_app/src/components/sections/Closing.tsx",
       "source_location": "L1",
       "id": "web_app_src_components_sections_closing_tsx",
-      "community": 8
+      "community": 9
     },
     {
       "label": "Closing()",
@@ -297,7 +297,7 @@
       "source_file": "web_app/src/components/sections/Closing.tsx",
       "source_location": "L3",
       "id": "closing_closing",
-      "community": 8
+      "community": 9
     },
     {
       "label": "FeatureIcon()",
@@ -305,7 +305,7 @@
       "source_file": "web_app/src/components/sections/Closing.tsx",
       "source_location": "L104",
       "id": "closing_featureicon",
-      "community": 8
+      "community": 9
     },
     {
       "label": "Outcome.tsx",
@@ -345,7 +345,7 @@
       "source_file": "mobile_app/app/index.tsx",
       "source_location": "L1",
       "id": "mobile_app_app_index_tsx",
-      "community": 9
+      "community": 10
     },
     {
       "label": "formatReadingTime()",
@@ -353,7 +353,7 @@
       "source_file": "mobile_app/app/index.tsx",
       "source_location": "L19",
       "id": "index_formatreadingtime",
-      "community": 9
+      "community": 10
     },
     {
       "label": "handleSignOut()",
@@ -361,7 +361,7 @@
       "source_file": "mobile_app/app/index.tsx",
       "source_location": "L62",
       "id": "index_handlesignout",
-      "community": 9
+      "community": 10
     },
     {
       "label": "login.tsx",
@@ -369,7 +369,7 @@
       "source_file": "mobile_app/app/login.tsx",
       "source_location": "L1",
       "id": "mobile_app_app_login_tsx",
-      "community": 10
+      "community": 11
     },
     {
       "label": "handleSignIn()",
@@ -377,7 +377,7 @@
       "source_file": "mobile_app/app/login.tsx",
       "source_location": "L18",
       "id": "login_handlesignin",
-      "community": 10
+      "community": 11
     },
     {
       "label": "handleSignUp()",
@@ -385,7 +385,7 @@
       "source_file": "mobile_app/app/login.tsx",
       "source_location": "L39",
       "id": "login_handlesignup",
-      "community": 10
+      "community": 11
     },
     {
       "label": "reader.tsx",
@@ -393,7 +393,7 @@
       "source_file": "mobile_app/app/reader.tsx",
       "source_location": "L1",
       "id": "mobile_app_app_reader_tsx",
-      "community": 11
+      "community": 12
     },
     {
       "label": "formatTime()",
@@ -401,7 +401,7 @@
       "source_file": "mobile_app/app/reader.tsx",
       "source_location": "L31",
       "id": "reader_formattime",
-      "community": 11
+      "community": 12
     },
     {
       "label": "formatAudioTime()",
@@ -409,7 +409,7 @@
       "source_file": "mobile_app/app/reader.tsx",
       "source_location": "L36",
       "id": "reader_formataudiotime",
-      "community": 11
+      "community": 12
     },
     {
       "label": "library.tsx",
@@ -489,7 +489,7 @@
       "source_file": "mobile_app/app/_layout.tsx",
       "source_location": "L1",
       "id": "mobile_app_app_layout_tsx",
-      "community": 7
+      "community": 8
     },
     {
       "label": "reset-project.js",
@@ -705,7 +705,7 @@
       "source_file": "mobile_app/src/components/external-link.tsx",
       "source_location": "L1",
       "id": "mobile_app_src_components_external_link_tsx",
-      "community": 12
+      "community": 13
     },
     {
       "label": "ExternalLink()",
@@ -713,7 +713,7 @@
       "source_file": "mobile_app/src/components/external-link.tsx",
       "source_location": "L7",
       "id": "external_link_externallink",
-      "community": 12
+      "community": 13
     },
     {
       "label": "async()",
@@ -721,7 +721,7 @@
       "source_file": "mobile_app/src/components/external-link.tsx",
       "source_location": "L13",
       "id": "external_link_async",
-      "community": 12
+      "community": 13
     },
     {
       "label": "haptic-tab.tsx",
@@ -921,7 +921,7 @@
       "source_file": "mobile_app/src/hooks/useSceneAudio.ts",
       "source_location": "L1",
       "id": "mobile_app_src_hooks_usesceneaudio_ts",
-      "community": 13
+      "community": 14
     },
     {
       "label": "ramp()",
@@ -929,7 +929,7 @@
       "source_file": "mobile_app/src/hooks/useSceneAudio.ts",
       "source_location": "L15",
       "id": "usesceneaudio_ramp",
-      "community": 13
+      "community": 14
     },
     {
       "label": "useSceneAudio()",
@@ -937,7 +937,7 @@
       "source_file": "mobile_app/src/hooks/useSceneAudio.ts",
       "source_location": "L45",
       "id": "usesceneaudio_usesceneaudio",
-      "community": 13
+      "community": 14
     },
     {
       "label": "use-color-scheme.web.ts",
@@ -1017,7 +1017,7 @@
       "source_file": "mobile_app/src/hooks/useChapterAudio.ts",
       "source_location": "L1",
       "id": "mobile_app_src_hooks_usechapteraudio_ts",
-      "community": 14
+      "community": 15
     },
     {
       "label": "waitForWebAudioReady()",
@@ -1025,7 +1025,7 @@
       "source_file": "mobile_app/src/hooks/useChapterAudio.ts",
       "source_location": "L35",
       "id": "usechapteraudio_waitforwebaudioready",
-      "community": 14
+      "community": 15
     },
     {
       "label": "useChapterAudio()",
@@ -1033,7 +1033,7 @@
       "source_file": "mobile_app/src/hooks/useChapterAudio.ts",
       "source_location": "L75",
       "id": "usechapteraudio_usechapteraudio",
-      "community": 14
+      "community": 15
     },
     {
       "label": "storage.ts",
@@ -1041,7 +1041,7 @@
       "source_file": "mobile_app/src/lib/storage.ts",
       "source_location": "L1",
       "id": "mobile_app_src_lib_storage_ts",
-      "community": 15
+      "community": 16
     },
     {
       "label": "getNativeStorage()",
@@ -1049,7 +1049,7 @@
       "source_file": "mobile_app/src/lib/storage.ts",
       "source_location": "L28",
       "id": "storage_getnativestorage",
-      "community": 15
+      "community": 16
     },
     {
       "label": "getPlatformStorage()",
@@ -1057,7 +1057,7 @@
       "source_file": "mobile_app/src/lib/storage.ts",
       "source_location": "L42",
       "id": "storage_getplatformstorage",
-      "community": 15
+      "community": 16
     },
     {
       "label": "aliasTest.ts",
@@ -1209,23 +1209,31 @@
       "source_file": "mobile_app/src/store/readerSlice.ts",
       "source_location": "L1",
       "id": "mobile_app_src_store_readerslice_ts",
-      "community": 16
+      "community": 7
+    },
+    {
+      "label": "normalizeProgress()",
+      "file_type": "code",
+      "source_file": "mobile_app/src/store/readerSlice.ts",
+      "source_location": "L54",
+      "id": "readerslice_normalizeprogress",
+      "community": 7
     },
     {
       "label": "getProgress()",
       "file_type": "code",
       "source_file": "mobile_app/src/store/readerSlice.ts",
-      "source_location": "L45",
+      "source_location": "L73",
       "id": "readerslice_getprogress",
-      "community": 16
+      "community": 7
     },
     {
       "label": "selectProgress()",
       "file_type": "code",
       "source_file": "mobile_app/src/store/readerSlice.ts",
-      "source_location": "L50",
+      "source_location": "L78",
       "id": "readerslice_selectprogress",
-      "community": 16
+      "community": 7
     }
   ],
   "links": [
@@ -2373,7 +2381,19 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "mobile_app/src/store/readerSlice.ts",
-      "source_location": "L45",
+      "source_location": "L54",
+      "weight": 1.0,
+      "_src": "mobile_app_src_store_readerslice_ts",
+      "_tgt": "readerslice_normalizeprogress",
+      "source": "mobile_app_src_store_readerslice_ts",
+      "target": "readerslice_normalizeprogress",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "mobile_app/src/store/readerSlice.ts",
+      "source_location": "L73",
       "weight": 1.0,
       "_src": "mobile_app_src_store_readerslice_ts",
       "_tgt": "readerslice_getprogress",
@@ -2385,7 +2405,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "mobile_app/src/store/readerSlice.ts",
-      "source_location": "L50",
+      "source_location": "L78",
       "weight": 1.0,
       "_src": "mobile_app_src_store_readerslice_ts",
       "_tgt": "readerslice_selectprogress",
@@ -2397,7 +2417,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "mobile_app/src/store/readerSlice.ts",
-      "source_location": "L51",
+      "source_location": "L79",
       "weight": 1.0,
       "_src": "readerslice_selectprogress",
       "_tgt": "readerslice_getprogress",
