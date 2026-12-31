@@ -1,3 +1,4 @@
+import { HeroMedia } from "@/components/HeroMedia";
 import { SectionReveal } from "@/components/SectionReveal";
 
 const heroNavItems = [
@@ -18,20 +19,7 @@ export function Hero() {
       <div className="section-grain" />
       <div className="relative min-h-[calc(100svh-2rem)] overflow-hidden rounded-[1.65rem] bg-[#171110] md:min-h-[calc(100svh-3rem)] md:rounded-[2rem]">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_62%_34%,rgba(242,208,160,0.12),transparent_28%),linear-gradient(180deg,rgba(24,17,15,0.84)_0%,rgba(46,31,24,0.52)_45%,rgba(18,12,11,0.9)_100%)]" />
-        <video
-          className="absolute inset-0 h-full w-full object-cover"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-          aria-label="Animated immersive field"
-        >
-          <source
-            src="/images/assets/Extend_duration__extended_202605122127.mp4"
-            type="video/mp4"
-          />
-        </video>
+        <HeroMedia />
         <div className="noise-overlay pointer-events-none absolute inset-0 opacity-65 mix-blend-overlay" />
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_62%_34%,rgba(242,208,160,0.18),transparent_28%),linear-gradient(180deg,rgba(0,0,0,0.24)_0%,rgba(0,0,0,0.14)_38%,rgba(0,0,0,0.78)_100%)]" />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[42%] bg-[linear-gradient(180deg,transparent,rgba(0,0,0,0.84)_82%)]" />

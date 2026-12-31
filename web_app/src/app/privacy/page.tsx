@@ -1,3 +1,25 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Privacy & Data Use",
+  description:
+    "How NeuroFocus handles waitlist details, reading progress, session preferences, and product usage data.",
+  alternates: {
+    canonical: "/privacy",
+  },
+  openGraph: {
+    url: "/privacy",
+    title: "Privacy & Data Use | NeuroFocus",
+    description:
+      "How NeuroFocus handles waitlist details, reading progress, session preferences, and product usage data.",
+  },
+  twitter: {
+    title: "Privacy & Data Use | NeuroFocus",
+    description:
+      "How NeuroFocus handles waitlist details, reading progress, session preferences, and product usage data.",
+  },
+};
+
 export default function PrivacyPage() {
   return (
     <main className="page-atmosphere min-h-screen bg-[#1c1412] px-6 py-12 md:px-8 md:py-16">
@@ -48,10 +70,10 @@ export default function PrivacyPage() {
               Users may request deletion of their stored data and contact the
               team about privacy questions at{" "}
               <a
-                href="mailto:privacy@neurofocus.app"
+                href="mailto:privacy@neurofocus.one"
                 className="text-[#E7E0CB] underline underline-offset-4"
               >
-                privacy@neurofocus.app
+                privacy@neurofocus.one
               </a>
               .
             </p>

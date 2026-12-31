@@ -126,6 +126,9 @@ export function Library() {
           </div>
 
           <div className="space-y-8 md:col-span-4">
+            <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-[#DEDBC8]/38">
+              Prototype UI · illustrative data
+            </p>
             <div className="rounded-[2rem] bg-[#E1E0CC] p-10 text-black shadow-[0_36px_86px_-50px_rgba(0,0,0,0.66)]">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="mb-6 text-on-primary" aria-hidden="true">
                 <path d="M3 3v18h18" /><path d="M7 16l4-8 4 4 4-8" />

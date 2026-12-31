@@ -24,6 +24,10 @@ export function Concept() {
 
               <div className="mt-10 space-y-6 text-base leading-relaxed text-[#DEDBC8]/72 md:text-lg md:leading-relaxed">
                 <p>
+                  NeuroFocus is an early-stage AI technology startup based in
+                  Kyiv, Ukraine.
+                </p>
+                <p>
                   NeuroFocus is an AI-powered immersive reading and digital
                   wellbeing platform that helps users rebuild deep attention
                   through guided reading sessions, adaptive audio, reflection

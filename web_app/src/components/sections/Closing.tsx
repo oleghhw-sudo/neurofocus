@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { SectionReveal } from "@/components/SectionReveal";
 
 export function Closing() {
@@ -53,20 +54,41 @@ export function Closing() {
           &ldquo;The quiet mind is the fertile mind.&rdquo;
         </p>
 
-        <div className="mx-auto mt-12 grid w-full max-w-4xl gap-6 text-left md:grid-cols-2">
+        <div
+          id="contact"
+          className="mx-auto mt-12 grid w-full max-w-4xl gap-6 text-left md:grid-cols-2"
+        >
           <div className="rounded-[2rem] border border-white/8 bg-white/[0.04] p-8 shadow-[0_28px_72px_-50px_rgba(0,0,0,0.68)]">
             <p className="text-[11px] font-medium uppercase tracking-[0.24em] text-[#DEDBC8]/52">
               Founder / Team
             </p>
             <p className="mt-4 text-base leading-relaxed text-[#DEDBC8]/72">
-              NeuroFocus is currently in early MVP development as a founder-led
-              project. For partnerships, grants, pilots, and startup programs:
+              NeuroFocus is an independent early-stage technology startup based
+              in Kyiv, Ukraine.
+            </p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-[repeat(auto-fit,minmax(12rem,1fr))]">
+              <div>
+                <p className="font-serif text-xl text-[#E7E0CB]">
+                  Oleh Khukhashvili
+                </p>
+                <p className="mt-1 text-sm text-[#DEDBC8]/58">
+                  Co-Founder &amp; CEO
+                </p>
+              </div>
+            </div>
+            <p className="mt-6 text-base leading-relaxed text-[#DEDBC8]/72">
+              We are building an AI-powered immersive reading platform for
+              adults, combining adaptive reading, AI-assisted comprehension,
+              reflection, and responsive audio environments.
+            </p>
+            <p className="mt-6 text-base leading-relaxed text-[#DEDBC8]/72">
+              For partnerships, pilots, grants and startup programs:
             </p>
             <a
-              href="mailto:founder@neurofocus.app"
+              href="mailto:founder@neurofocus.one"
               className="mt-4 inline-block font-serif text-xl italic text-[#E7E0CB] underline underline-offset-4"
             >
-              founder@neurofocus.app
+              founder@neurofocus.one
             </a>
           </div>
 
@@ -81,19 +103,44 @@ export function Closing() {
               deletion of stored data.
             </p>
             <a
-              href="mailto:privacy@neurofocus.app"
+              href="mailto:privacy@neurofocus.one"
               className="mt-4 inline-block font-serif text-xl italic text-[#E7E0CB] underline underline-offset-4"
             >
-              privacy@neurofocus.app
+              privacy@neurofocus.one
             </a>
           </div>
         </div>
 
-        <div className="mt-12 flex flex-wrap items-center justify-center gap-6 text-sm text-[#DEDBC8]/56 md:gap-8">
-          <a href="#" className="transition-colors hover:text-[#E1E0CC]">Journal</a>
-          <a href="#" className="transition-colors hover:text-[#E1E0CC]">Principles</a>
-          <a href="/privacy" className="transition-colors hover:text-[#E1E0CC]">Privacy</a>
-        </div>
+        <footer className="mx-auto mt-14 w-full max-w-4xl border-t border-white/8 pt-10 text-left">
+          <div className="grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
+            <div className="text-sm leading-relaxed text-[#DEDBC8]/60">
+              <p className="font-serif text-2xl text-[#E7E0CB]">NeuroFocus</p>
+              <p className="mt-2">AI-powered immersive reading platform</p>
+              <p>Kyiv, Ukraine</p>
+              <a
+                href="https://neurofocus.one"
+                className="transition-colors hover:text-[#E1E0CC]"
+              >
+                neurofocus.one
+              </a>
+              <a
+                href="mailto:founder@neurofocus.one"
+                className="mt-2 block transition-colors hover:text-[#E1E0CC]"
+              >
+                founder@neurofocus.one
+              </a>
+            </div>
+            <nav
+              aria-label="Footer"
+              className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-[#DEDBC8]/56 md:justify-end"
+            >
+              <Link href="/#concept" className="transition-colors hover:text-[#E1E0CC]">About</Link>
+              <Link href="/privacy" className="transition-colors hover:text-[#E1E0CC]">Privacy</Link>
+              <Link href="/terms" className="transition-colors hover:text-[#E1E0CC]">Terms</Link>
+              <Link href="/#contact" className="transition-colors hover:text-[#E1E0CC]">Contact</Link>
+            </nav>
+          </div>
+        </footer>
       </SectionReveal>
     </section>
   );

@@ -14,6 +14,9 @@ export function Outcome() {
           <p className="mb-5 text-[11px] font-medium uppercase tracking-[0.28em] text-[#DEDBC8]/56">
             Session Review
           </p>
+          <p className="mb-4 text-[10px] font-medium uppercase tracking-[0.2em] text-[#DEDBC8]/38">
+            Prototype UI · illustrative session data
+          </p>
           <h2 className="mb-6 font-serif text-5xl leading-tight text-[#E7E0CB] md:text-7xl">
             You stayed with the <span className="italic">text.</span>
           </h2>
